@@ -1,24 +1,31 @@
 ## List titles(글감들)
-- URL  
+- **URL**  
+
   /v1/titles
 
-- Method  
-  GET
+- **Method**  
+
+  `GET`
 
 - URL Params
+
 - Data Params
+
 - Required:
+
 - Success Response
 - Error Response
 - Sample Call:
 - Notes: 
 
 ## List postings in a title
-- URL
+- **URL**
   /v1/
 
 - Method
-  GET
+
+  `GET`
+
 - URL Params
 - Data Params
 - Required:
@@ -29,8 +36,11 @@
 
 ## Write a posting
 - URL
-- Method
-POST
+
+- **Method**
+
+  `POST`
+
 - URL Params
 - Data Params
 - Required:
