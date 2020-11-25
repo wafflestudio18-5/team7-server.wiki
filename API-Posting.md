@@ -20,6 +20,7 @@
 
 ## List postings in a title
 - **URL**
+
   /v1/
 
 - Method
