@@ -1,8 +1,12 @@
 ## List titles(글감들)
 - URL
+
 /v1/titles
+
 - Method
+
 GET
+
 - URL Params
 - Data Params
 - Required:
@@ -13,8 +17,11 @@ GET
 
 ## List postings in a title
 - URL
+
 /v1/
+
 - Method
+
 GET
 - URL Params
 - Data Params
