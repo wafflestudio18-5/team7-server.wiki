@@ -2,7 +2,7 @@
 - URL  
   /v1/titles
 
-- Method
+- Method  
   GET
 
 - URL Params
