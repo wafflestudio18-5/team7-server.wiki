@@ -23,7 +23,15 @@
       Content:   
       ```
       {
-      
+          "id": User id,   
+          "username": User username,
+          "writers": [
+              {
+                  "id": User id,
+                  "username": User username,
+                  "description": User description,
+              }
+          ],
       }
       ```
 * Error Response:
