@@ -131,7 +131,7 @@ token을 invalidate합니다.
         "username": User name,
         "phone_number": Phone number,
         "nickname": Nickname,
-        "introduction": 한 줄 소개,
+        "description": User description,
         "last_login": User last_login,
         "date_joined": User date_joined,
       }
@@ -158,7 +158,7 @@ token을 invalidate합니다.
 - **Data Params**
   
   **Required**:
-  `nickname=[string]` `introduction=[string]`
+  `nickname=[string]` `description=[string]`
 
   None
 
@@ -169,9 +169,9 @@ token을 invalidate합니다.
       {
         "id": user id
         "username": User name,
-        "nickname": Nickname,
         "phone_number": Phone number,
-        "introduction": 한 줄 소개,
+        "nickname": Nickname,
+        "description": User description,
         "last_login": User last_login,
         "date_joined": User date_joined,
       }
