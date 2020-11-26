@@ -47,7 +47,7 @@ DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
 ## List postings in a title
 - **URL**
 
-  /v1/posting
+  /v1/title/{title-pk}
 
 - **Method**
 
@@ -55,6 +55,7 @@ DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
 
 - **URL Params**
 
+  `None`
 
 - **Data Params**
   **Required**:
@@ -66,7 +67,10 @@ DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
     ```
     {
       "title": "TITLE",
-
+      "postings": [
+        "title": "TITLE",
+        "posting": ......
+      ]
     }
     ```
 
@@ -82,6 +86,9 @@ DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
 글쓰기 기능입니다. 
 
 - URL
+
+  /v1/title/{title-pk}/posting  
+  /v1/posting
 
 - **Method**
 
