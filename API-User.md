@@ -195,7 +195,7 @@ token을 invalidate합니다.
 
 - **URL Params**
 
-  `page`: page number
+  `page` : page number
 
 - **Data Params**
   
