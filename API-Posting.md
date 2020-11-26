@@ -32,10 +32,19 @@ DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
   `GET`
 
 - **URL Params**
- 
-  `None`
+filter 기능을 위해 필요. 
+
+  `time` : day, week, month 중 하나. 오늘/이번주/이번달. 없으면 전체
+
+  `order` : earlist, most_read중 하나. 없으면 가장 최근 것부터. 
+
+  `official` : 있으면 공식 글만. 없으면 전체. 
+
+  `query` : 이름으로 글감 검색할 때 사용.
 
 - **Data Params**
+  
+  `None`
 
   **Required**:
 
@@ -110,7 +119,7 @@ DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
 - **URL**
 - **Method**
 
-`GET`
+  `GET`
 
 - **URL Params**
 - **Data Params**
