@@ -11,6 +11,8 @@ POST /v1/title/{title-pk}/posting : title-pk에 해당하는 글감에 대한 �
 
 GET /v1/posting : 앱 켜면 가장 먼저 나오는 오늘의 글감 - 인용구 - 읽을거리 보여주기 
 
+POST /v1/posting : 오늘의 글감에 대한 글 쓰기. `POST /v1/title/{title-pk}/posting`에서 title-pk만 자동으로 정해주는 건데, 사실 이 API가 별도로 있어야 하는지 헷갈림. 
+
 GET /v1/posting/{posting-id} : posting-id에 해당하는 글 보기
 
 PUT /v1/posting/{posting-id} : posting-id 에 해당하는 글 수정
