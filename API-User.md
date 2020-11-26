@@ -183,7 +183,7 @@ token을 invalidate합니다.
 
 ***
 ## 유저 정보 ID   
-유저의 nickname, description, 공개된 포스팅들을 반환
+유저의 nickname, description, 공개된 포스팅들을 반환합니다.   
    
 - **URL**  
 
