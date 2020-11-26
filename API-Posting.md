@@ -1,41 +1,84 @@
+## Posting
+GET /v1/title : 글감 List 조회
+
+POST /v1/title : 글감 생성(관리자만 쓸 수 있도록 하기)
+
+GET /v1/title/{title-pk} : 글감 하나에 있는 글들 조회
+
+DELETE /v1/title : 글감 삭제(글감을 삭제할 일이 있을지 모르겠지만..?)
+
+POST /v1/title/{title-pk}/posting : title-pk에 해당하는 글감에 대한 글쓰기
+
+GET /v1/posting : 앱 켜면 가장 먼저 나오는 오늘의 글감 - 인용구 - 읽을거리 보여주기 
+
+GET /v1/posting/{posting-id} : posting-id에 해당하는 글 보기
+
+PUT /v1/posting/{posting-id} : posting-id 에 해당하는 글 수정
+
+DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
+
+
+---
+
 ## List titles(글감들)
 - **URL**  
 
-  /v1/titles
+  /v1/title
 
 - **Method**  
 
   `GET`
 
-- URL Params
+- **URL Params**
+ 
+  `None`
 
-- Data Params
+- **Data Params**
 
-- Required:
+  **Required**:
 
-- Success Response
-- Error Response
-- Sample Call:
-- Notes: 
+- **Success Response**
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
 
 ## List postings in a title
 - **URL**
 
-  /v1/
+  /v1/posting
 
-- Method
+- **Method**
 
   `GET`
 
-- URL Params
-- Data Params
-- Required:
-- Success Response
-- Error Response
+- **URL Params**
+
+
+- **Data Params**
+  **Required**:
+
+
+- **Success Response**
+  - code: 200
+  - Content:
+    ```
+    {
+      "title": "TITLE",
+
+    }
+    ```
+
+- **Error Response**
+
+
 - Sample Call:
+
+
 - Notes: 
 
 ## Write a posting
+글쓰기 기능입니다. 
+
 - URL
 
 - **Method**
@@ -43,7 +86,11 @@
   `POST`
 
 - URL Params
+
+
 - Data Params
+
+
 - Required:
 - Success Response
 - Error Response
@@ -51,13 +98,15 @@
 - Notes: 
 
 ## Search postings and titles(글감)
-- URL
-- Method
-GET
-- URL Params
-- Data Params
-- Required:
-- Success Response
-- Error Response
-- Sample Call:
-- Notes: 
+- **URL**
+- **Method**
+
+`GET`
+
+- **URL Params**
+- **Data Params**
+- **Required**:
+- **Success Response**
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
