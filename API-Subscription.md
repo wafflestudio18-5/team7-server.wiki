@@ -1,16 +1,16 @@
 ## Subscription
-> [POST /v1/subscription/](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#subscribe) 구독하기   
-> [DELETE /v1/subscription/ ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#unsubscribe) 구독취소   
-> [GET /v1/subscription/ ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#%EA%B5%AC%EB%8F%85-%EA%B8%80-%EB%AA%A9%EB%A1%9D) 구독 글 목록 (구독 메뉴 메인화면)   
-> [GET /v1/subscription/writers/ ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#%EA%B5%AC%EB%8F%85-%EC%9E%91%EA%B0%80-%EB%AA%A9%EB%A1%9D) 구독 작가 목록 (구독 - 내가 구독)     
-> [GET /v1/subscription/subscribers/ ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#%EB%82%98%EB%A5%BC-%EA%B5%AC%EB%8F%85%ED%95%98%EB%8A%94-%EA%B5%AC%EB%8F%85%EC%9E%90-%EB%AA%A9%EB%A1%9D) 구독자 목록 (구독 - 나를 구독) 
+> [POST /users/{user_id}/subscribe](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#subscribe) 구독하기   
+> [POST /users/{user_id}/unsubscribe ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#unsubscribe) 구독취소   
+> [GET /postings/subscribed ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#%EA%B5%AC%EB%8F%85-%EA%B8%80-%EB%AA%A9%EB%A1%9D) 구독 글 목록 (구독 메뉴 메인화면)   
+> [GET /users/subscribed ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#%EA%B5%AC%EB%8F%85-%EC%9E%91%EA%B0%80-%EB%AA%A9%EB%A1%9D) 구독 작가 목록 (구독 - 내가 구독)     
+> [GET /subscribers ](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscription#%EB%82%98%EB%A5%BC-%EA%B5%AC%EB%8F%85%ED%95%98%EB%8A%94-%EA%B5%AC%EB%8F%85%EC%9E%90-%EB%AA%A9%EB%A1%9D) 구독자 목록 (구독 - 나를 구독) 
 
 ***
 
 ###  Subscribe
 구독하기
 * URL   
-/v1/subscription/   
+`/users/{user_id}/subscribe/`    
 * Method:   
 `POST`   
 * URL Params   
@@ -24,8 +24,6 @@
       Content:   
       ```
       {
-          "id": User id,   
-          "username": User username,
           "writers": [
               {
                   "id": User id,
@@ -44,9 +42,9 @@
 ###  Unsubscribe
 구독취소
 * URL   
-/v1/subscription/   
+`/users/{user_id}/unsubscribe/`    
 * Method:   
-`DELETE`   
+`POST`   
 * URL Params   
 `None`   
 * Data Params   
@@ -58,8 +56,6 @@
       Content:   
       ```
       {
-          "id": User id,   
-          "username": User username,
           "writers": [
               {
                   "id": User id,
@@ -79,7 +75,7 @@
 ###  구독 글 목록
 구독 메뉴의 메인페이지, 내가 구독한 작가들의 글들 최신순으로 나열   
 * URL   
-/v1/subscription/
+`/postings/subscribed/`   
 * Method:   
 `GET`   
 * URL Params   
@@ -113,7 +109,7 @@
 ###  구독 작가 목록
 구독목록 - 내가 구독  
 * URL   
-/v1/subscription/writers/   
+`/users/subscribed/`    
 * Method:   
 `GET`   
 * URL Params   
@@ -125,8 +121,6 @@
       Content:   
       ```
       {
-          "id": User id,   
-          "username": User username,
           "writers": [ (내가 구독하는 작가들)
               {
                   "id": User id,
@@ -146,7 +140,7 @@
 ###  나를 구독하는 구독자 목록
 구독목록 - 나를 구독  
 * URL   
-/v1/subscription/subscribers/   
+`/subscribers/`      
 * Method:   
 `GET`   
 * URL Params   
@@ -158,8 +152,6 @@
       Content:   
       ```
       {
-          "id": User id,   
-          "username": User username,
           "subscribers": [ (나를 구독하는 구독자들)
               {
                   "id": User id,
