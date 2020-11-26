@@ -38,10 +38,10 @@
 - **Notes**: 
 
 ***
-## 회원가입
+## 로그인
 - **URL**  
 
-  /user
+  /user/login
 
 - **Method**  
 
@@ -56,10 +56,6 @@
   **Required**:
 
   `facebookid=[string]` `accessToken=[string]`
-
-  **Required**:
-
-  `nickname=[string]`
 
 - **Success Response**
     - **Code:** 201
