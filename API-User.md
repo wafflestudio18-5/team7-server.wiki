@@ -129,8 +129,8 @@ token을 invalidate합니다.
       {
         "id": user id
         "username": User name,
-        "nickname": Nickname,
         "phone_number": Phone number,
+        "nickname": Nickname,
         "introduction": 한 줄 소개,
         "last_login": User last_login,
         "date_joined": User date_joined,
