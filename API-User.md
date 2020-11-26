@@ -26,7 +26,7 @@
   `facebookid=[string]` `accessToken=[string]` `nickname=[string]`
 
 - **Success Response**
-    - **Code:** 200
+    - **Code:** 200   
       **Content**
       ```
       {
@@ -58,7 +58,7 @@
   `facebookid=[string]` `accessToken=[string]`
 
 - **Success Response**
-    - **Code:** 201
+    - **Code:** 201   
       **Content**
       ```
       {
@@ -91,7 +91,7 @@ token을 invalidate합니다.
   None
 
 - **Success Response**
-    - **Code:** 200
+    - **Code:** 200   
       **Content**
       ```
       {
