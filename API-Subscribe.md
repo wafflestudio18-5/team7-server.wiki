@@ -2,8 +2,8 @@
 > [POST /v1/subscribe/ 구독하기](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#subscribe)   
 > [DELETE /v1/subscribe/ 구독취소](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#unsubscribe)   
 > [GET /v1/subscribe/ 구독 글 목록](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#%EA%B5%AC%EB%8F%85-%EA%B8%80-%EB%AA%A9%EB%A1%9D)   
-> [GET /v1/subscribe/writer/ 구독 작가 목록](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#%EA%B5%AC%EB%8F%85-%EC%9E%91%EA%B0%80-%EB%AA%A9%EB%A1%9D)     
-> [GET /v1/subscribe/subscriber/ 구독자 목록](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#%EB%82%98%EB%A5%BC-%EA%B5%AC%EB%8F%85%ED%95%98%EB%8A%94-%EA%B5%AC%EB%8F%85%EC%9E%90-%EB%AA%A9%EB%A1%9D) 
+> [GET /v1/subscribe/writers/ 구독 작가 목록](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#%EA%B5%AC%EB%8F%85-%EC%9E%91%EA%B0%80-%EB%AA%A9%EB%A1%9D)     
+> [GET /v1/subscribe/subscribers/ 구독자 목록](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#%EB%82%98%EB%A5%BC-%EA%B5%AC%EB%8F%85%ED%95%98%EB%8A%94-%EA%B5%AC%EB%8F%85%EC%9E%90-%EB%AA%A9%EB%A1%9D) 
 
 ***
 
@@ -114,7 +114,7 @@
 ###  구독 작가 목록
 구독목록 - 내가 구독  
 * URL   
-/v1/subscribe/writer/   
+/v1/subscribe/writers/   
 * Method:   
 `GET`   
 * URL Params   
@@ -147,7 +147,7 @@
 ###  나를 구독하는 구독자 목록
 구독목록 - 나를 구독  
 * URL   
-/v1/subscribe/subscriber/   
+/v1/subscribe/subscribers/   
 * Method:   
 `GET`   
 * URL Params   
