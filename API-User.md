@@ -2,8 +2,8 @@
 > [POST /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#회원가입) 회원가입   
 > [PUT /user/login](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#로그인) 로그인   
 > [POST /user/logout](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#로그아웃) 로그아웃   
-> [GET /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#사용자-정보) 사용자 정보   
-> [PUT /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#사용자-정보-업데이트) 사용자 정보 업데이트   
+> [GET /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보) 유저 정보   
+> [PUT /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보-업데이트) 유저 정보 업데이트   
 ***
 ## 회원가입
 - **URL**  
@@ -102,7 +102,7 @@ token을 invalidate합니다.
 - **Notes**: 
 
 ***
-## 사용자 정보   
+## 유저 정보   
    
 - **URL**  
 
@@ -141,7 +141,7 @@ token을 invalidate합니다.
 - **Notes**: 
 
 ***
-## 사용자 정보 업데이트   
+## 유저 정보 업데이트   
    
 - **URL**  
 
