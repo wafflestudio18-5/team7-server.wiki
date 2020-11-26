@@ -1,6 +1,6 @@
 ## User
 > [POST /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) 회원가입   
-> POST /user/login 로그인   
+> [PUT /user/login](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%EB%A1%9C%EA%B7%B8%EC%9D%B8) 로그인   
 > POST /user/logout 로그아웃   
 > DELETE /user/sign_out 계정 탈퇴   
 > GET /user 사용자 정보   
@@ -26,7 +26,7 @@
   `facebookid=[string]` `accessToken=[string]` `nickname=[string]`
 
 - **Success Response**
-    - **Code:** 201
+    - **Code:** 200
       **Content**
       ```
       {
@@ -45,7 +45,7 @@
 
 - **Method**  
 
-  `POST`
+  `PUT`
 
 - **URL Params**
 
@@ -63,6 +63,39 @@
       ```
       {
         "auth_token": "TOKEN"
+      }
+      ```
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
+
+***
+## 로그아웃   
+token을 invalidate합니다.   
+- **URL**  
+
+  /user/logout
+
+- **Method**  
+
+  `POST`
+
+- **URL Params**
+
+  None
+
+- **Data Params**
+  
+  **Required**:
+
+  None
+
+- **Success Response**
+    - **Code:** 200
+      **Content**
+      ```
+      {
+        
       }
       ```
 - **Error Response**
