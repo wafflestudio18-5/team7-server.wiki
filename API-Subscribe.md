@@ -79,11 +79,11 @@
 ###  구독 글 목록
 구독 메뉴의 메인페이지, 내가 구독한 작가들의 글들 최신순으로 나열   
 * URL   
-/v1/subscribe/   
+/v1/subscribe/
 * Method:   
 `GET`   
 * URL Params   
-`None`   
+`page`
 * Data Params   
 `None`   
 * Success Response:   
@@ -91,8 +91,6 @@
       Content:   
       ```
       {
-          "id": User id,   
-          "username": User username,
           "postings": [ (내가 구독하는 작가들의 글)
               {
                   "id": Posting id,
@@ -103,6 +101,7 @@
               },
               ...
           ],(구독하는 작가의 글들이 없는 경우 [])
+           "exists_more": Boolean
       }
       ```
 * Error Response:
