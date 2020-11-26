@@ -96,9 +96,9 @@
           "postings": [ (내가 구독하는 작가들의 글)
               {
                   "id": Posting id,
-                  "title": Title titlename (or id?),
+                  "title": Title titlename (or id?)(or Title Object?{}),
                   "content": Posting content,
-                  "writer": User username (or id?),
+                  "writer": User username (or id?)(or User obejct?{}),
                   "created_at": Posting created_at,
               },
               ...
