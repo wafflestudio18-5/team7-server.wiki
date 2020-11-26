@@ -128,12 +128,9 @@ token을 invalidate합니다.
       {
         "id": user id
         "username": User name,
-        "phone_number": Phone number,
         "nickname": Nickname,
         "description": User description,
         "first_posting": First Posting Time,
-        "last_login": User last_login,
-        "date_joined": User date_joined,
       }
       ```
 - **Error Response**
@@ -169,12 +166,9 @@ token을 invalidate합니다.
       {
         "id": user id
         "username": User name,
-        "phone_number": Phone number,
         "nickname": Nickname,
         "description": User description,
         "first_posting": First Posting Time,
-        "last_login": User last_login,
-        "date_joined": User date_joined,
       }
       ```
 - **Error Response**
