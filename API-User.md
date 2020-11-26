@@ -1,7 +1,7 @@
 ## User
 > [POST /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) 회원가입   
 > [PUT /user/login](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%EB%A1%9C%EA%B7%B8%EC%9D%B8) 로그인   
-> POST /user/logout 로그아웃   
+> [POST /user/logout](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83) 로그아웃   
 > DELETE /user/sign_out 계정 탈퇴   
 > GET /user 사용자 정보   
 > PUT /user 유저 프로필 업데이트   
