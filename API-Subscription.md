@@ -17,8 +17,8 @@
 `None`   
 * Data Params   
 **Required:**   
-구독할 User       
-    `writer_id` #글 작성자(피구독자)   
+내가 구독하려는 writer(User)       
+    `{user_id}` #글 작성자(피구독자)   
 * Success Response:   
     * Code: 201    
       Content:   
@@ -49,8 +49,8 @@
 `None`   
 * Data Params   
 **Required:**   
-구독 취소할 User     
-    `writer_id` #글 작성자(피구독자)   
+구독 취소하려는 writer(User)     
+    `user_id` #글 작성자(피구독자)   
 * Success Response:   
     * Code: 200    
       Content:   
