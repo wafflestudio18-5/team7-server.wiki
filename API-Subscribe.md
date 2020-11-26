@@ -1,6 +1,6 @@
 ## Subscribe
-> [POST /v1/subscribe/ 구독하기](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe/_edit#subscribe-1)   
-> [DELETE /v1/subscribe/ 구독취소](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe/_edit#unsubscribe)   
+> [POST /v1/subscribe/ 구독하기](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#subscribe)   
+> [DELETE /v1/subscribe/ 구독취소](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe#unsubscribe)   
 > [GET /v1/subscribe/ 구독 글 목록](https://github.com/wafflestudio18-5/team7-server/wiki/API-Subscribe/_edit#%EA%B5%AC%EB%8F%85%ED%95%9C-%EC%9E%91%EA%B0%80%EB%93%A4%EC%9D%98-%EA%B8%80-%EB%AA%A9%EB%A1%9D)   
 > `GET /v1/subscribe/writer/` 내가 구독한 작가목록__ **구독목록(내가구독)**     
 > `GET /v1/subscribe/subscriber/` 나를 구독한 사람목록__ **구독목록(나를 구독)**   
@@ -76,7 +76,7 @@
 
 ***
 
-###  구독한 작가들의 글 목록
+###  구독 글 목록
 구독 메뉴의 메인페이지, 내가 구독한 작가들의 글들 최신순으로 나열   
 * URL   
 /v1/subscribe/   
@@ -111,7 +111,7 @@
 
 ***
 
-###  구독한 작가 목록
+###  구독 작가 목록
 구독목록 - 내가 구독  
 * URL   
 /v1/subscribe/writer/   
