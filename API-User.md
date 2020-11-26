@@ -3,7 +3,7 @@
 > [PUT /user/login](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%EB%A1%9C%EA%B7%B8%EC%9D%B8) 로그인   
 > [POST /user/logout](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83) 로그아웃   
 > [GET /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4) 사용자 정보   
-> [PUT /user]https://github.com/wafflestudio18-5/team7-server/wiki/API-User#사용자-정보-업데이트) 사용자 정보 업데이트   
+> [PUT /user](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#사용자-정보-업데이트) 사용자 정보 업데이트   
 ***
 ## 회원가입
 - **URL**  
