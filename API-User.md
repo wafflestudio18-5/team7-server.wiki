@@ -93,9 +93,7 @@ token을 invalidate합니다.
     - **Code:** 200   
       **Content**
       ```
-      {
-        
-      }
+      null
       ```
 - **Error Response**
 - **Sample Call**:
