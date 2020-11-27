@@ -8,7 +8,7 @@
 ### 담아가기   
    
 * URL   
-`postings/{posting_id}/scrap/`   
+`postings/{posting_id}/scrap`   
 * Method:   
 `POST`   
 * URL Params   
@@ -41,7 +41,7 @@
 ### 담아온 글 삭제   
    
 * URL   
-`postings/{posting_id}/scrap/`   
+`postings/{posting_id}/scrap`   
 * Method:   
 `DELETE`   
 * URL Params   
@@ -74,7 +74,7 @@
 ### 담아온 글 목록  
    
 * URL   
-`postings/scrapped/`   
+`postings/scrapped`   
 * Method:   
 `GET`   
 * URL Params   
