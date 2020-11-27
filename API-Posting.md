@@ -1,31 +1,30 @@
 ## Posting
-GET /v1/title : 글감 List 조회
+> [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 List
 
-POST /v1/title : 글감 생성(관리자만 쓸 수 있도록 하기)
+> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 생성
 
-GET /v1/title/{title-pk} : 글감 하나에 있는 글들 조회
+> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 삭제
 
-DELETE /v1/title : 글감 삭제(글감을 삭제할 일이 있을지 모르겠지만..?)
+> [GET /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 보기
 
-POST /v1/title/{title-pk}/posting : title-pk에 해당하는 글감에 대한 글쓰기
+> [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 오늘의 글감 보기
 
-GET /v1/posting : 앱 켜면 가장 먼저 나오는 오늘의 글감 - 인용구 - 읽을거리 보여주기 
+> [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 쓰기 
 
-POST /v1/posting : 오늘의 글감에 대한 글 쓰기. `POST /v1/title/{title-pk}/posting`에서 title-pk만 자동으로 정해주는 건데, 사실 이 API가 별도로 있어야 하는지 헷갈림. 
+> [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 보기
 
-GET /v1/posting/{posting-id} : posting-id에 해당하는 글 보기
+> [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 수정
 
-PUT /v1/posting/{posting-id} : posting-id 에 해당하는 글 수정
-
-DELETE /v1/posting/{posting-id} : posting-id 에 해당하는 글 삭제
+> [DELETE /postings/{posting-id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 삭제
 
 
 ---
 
-## List titles(글감들)
+## titles
+글감 리스트 보여주기
 - **URL**  
 
-  /v1/title
+  /title
 
 - **Method**  
 
@@ -46,17 +45,31 @@ filter 기능을 위해 필요.
   
   `None`
 
-  **Required**:
+- **Success Response**:
+  - Code: 200
 
-- **Success Response**
+    Content:
+    ```
+    {
+      "titles": [
+        {
+          "id": Title id,
+          "titlename": Title name,
+          
+        },
+        ...
+      ]
+    }
+    ``` 
 - **Error Response**
 - **Sample Call**:
 - **Notes**: 
 
-## List postings in a title
+## postings
+해당 글감의 
 - **URL**
 
-  /v1/title/{title-pk}
+  /postings
 
 - **Method**
 
@@ -64,22 +77,27 @@ filter 기능을 위해 필요.
 
 - **URL Params**
 
-  `None`
-
-- **Data Params**
   **Required**:
 
+  `query` URL Param (글감 이름)
+
+- **Data Params**
+
+  `None`
 
 - **Success Response**
-  - code: 200
+  - code: 200 OK
   - Content:
     ```
     {
-      "title": "TITLE",
+      "title": Title name,
       "postings": [
-        "title": "TITLE",
-        "posting": ......
-      ]
+        {
+          "title": Title name,
+          "posting": ......
+        },
+        ...
+      ], 글감에 아직 글이 없으면 빈 리스트 []
     }
     ```
 
@@ -88,16 +106,14 @@ filter 기능을 위해 필요.
 
 - Sample Call:
 
-
 - Notes: 
 
 ## Write a posting
-글쓰기 기능입니다. 
+글쓰기. 
 
-- URL
+- **URL**
 
-  /v1/title/{title-pk}/posting  
-  /v1/posting
+  /posting  
 
 - **Method**
 
@@ -105,26 +121,45 @@ filter 기능을 위해 필요.
 
 - URL Params
 
+  `query` : 글감 이름. 없어도 글쓰기 가능. 
 
 - Data Params
 
+  `None`
 
-- Required:
 - Success Response
+  
+  Code: 201 CREATED
+
 - Error Response
 - Sample Call:
 - Notes: 
 
-## Search postings and titles(글감)
+## admin_titles
+(관리자)글감 생성
+
 - **URL**
+
+  /admin/titles  
+
 - **Method**
 
-  `GET`
+  `POST`
 
-- **URL Params**
-- **Data Params**
-- **Required**:
-- **Success Response**
-- **Error Response**
-- **Sample Call**:
-- **Notes**: 
+- URL Params
+  
+  **Required**:
+
+  `name`: 글감 이름
+
+- Data Params
+
+  `None`
+
+- Success Response
+  
+  Code: 201 CREATED
+
+- Error Response
+- Sample Call:
+- Notes: 
