@@ -1,15 +1,15 @@
 ## Posting
 > [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-titles) : 글감 List  
 
-> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#create-a-title) : 글감 생성  
-> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-a-title) : 글감 삭제  
-
 > [GET /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings) : 글감과 글들 보기  
 > [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings-today) : 오늘의 글감과 글들 보기  
 > [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#write-a-posting) : 글 쓰기   
 > [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-a-posting) : 글 보기  
 > [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#update-a-posting) : 글 수정  
 > [DELETE /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-a-posting) : 글 삭제  
+
+> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#create-a-title) : 글감 생성  
+> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-a-title) : 글감 삭제  
 
 ---
 
@@ -84,11 +84,14 @@ filter 기능을 위해 필요.
   - Content:
     ```
     {
-      "title": Title name,
+      "title": {
+        "titlename": 
+      },
       "postings": [
         {
-          "title": Title name,
-          "posting": ......
+          "username": User name,
+          "posting": Posting content,
+          "created_at": Posting created_at,
         },
         ...
       ], 글감에 아직 글이 없으면 빈 리스트 []
@@ -96,7 +99,8 @@ filter 기능을 위해 필요.
     ```
 
 - **Error Response**
-
+  Code: 401 BAD REQUEST   
+  Contents: {"error": "the title does not exist"}
 
 - Sample Call:
 
@@ -129,16 +133,16 @@ filter 기능을 위해 필요.
       "title": Title name,
       "postings": [
         {
-          "title": Title name,
-          "posting": ......
+          "username": User name,
+          "posting": Posting content,
+          "created_at": Posting created_at,
         },
         ...
       ], 글감에 아직 글이 없으면 빈 리스트 []
     }
     ```
 
-- **Error Response**
-
+- Error Response
 
 - Sample Call:
 
@@ -168,7 +172,15 @@ filter 기능을 위해 필요.
   
   Code: 201 CREATED
 
-  Contents: 
+  Contents:
+  ``` 
+    {
+      "titlename": Title name,
+      "username": User name,
+      "posting": Posting content,
+      "created_at": Posting created_at,
+    }
+  ```
 
 - Error Response
 - Sample Call:
@@ -198,6 +210,14 @@ filter 기능을 위해 필요.
   Code: 201 CREATED
 
   Contents: 
+  ```
+  {
+    "titlename": Title name,
+    "username": User name,
+    "posting": Posting content,
+    "created_at": Posting created_at,
+  }
+  ```
 
 - Error Response
 - Sample Call:
@@ -224,9 +244,17 @@ filter 기능을 위해 필요.
 
 - Success Response
   
-  Code: 201 CREATED
+  Code: 200 OK
 
   Contents: 
+  ```
+  {
+    "titlename": Title name,
+    "username": User name,
+    "posting": Posting content,
+    "created_at": Posting created_at,
+  }
+  ```
 
 - Error Response
 - Sample Call:
@@ -253,9 +281,9 @@ filter 기능을 위해 필요.
 
 - Success Response
   
-  Code: 201 CREATED
+  Code: 200 OK
 
-  Contents: 
+  Contents: `None`
 
 - Error Response
 - Sample Call:
@@ -287,6 +315,8 @@ filter 기능을 위해 필요.
   
   Code: 201 CREATED
 
+  Contents: `None`
+
 - Error Response
 - Sample Call:
 - Notes: 
@@ -315,6 +345,8 @@ filter 기능을 위해 필요.
 - Success Response
   
   Code: 200 OK
+
+  Contents: `None`
 
 - Error Response
 - Sample Call:
