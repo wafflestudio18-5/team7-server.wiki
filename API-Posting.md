@@ -1,17 +1,17 @@
 ## Posting
-> [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 List  
-> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 생성  
-> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 삭제  
-> [GET /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings) : 글감 보기  
-> [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings) : 글 쓰기   
-> [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 오늘의 글감 보기  
+> [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-titles) : 글감 List  
+> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#admin-create-titles) : 글감 생성  
+> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#admin-delete-titles) : 글감 삭제  
+> [GET /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings) : 글감과 글들 보기  
+> [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings-today) : 오늘의 글감과 글들 보기  
+> [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#write-a-posting) : 글 쓰기   
 > [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings_one_posting) : 글 보기  
-> [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 수정  
-> [DELETE /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 삭제  
+> [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#update-postings) : 글 수정  
+> [DELETE /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-postings) : 글 삭제  
 
 ---
 
-## titles
+## Read titles
 글감 리스트 보여주기
 - **URL**  
 
@@ -56,8 +56,8 @@ filter 기능을 위해 필요.
 - **Sample Call**:
 - **Notes**: 
 
-## Show postings
-해당 글감의 글 리스트
+## Read postings
+해당 글감과 글 리스트
 
 - **URL**
 
@@ -72,6 +72,48 @@ filter 기능을 위해 필요.
   **Required**:
 
   `query` URL Param (글감 이름)
+
+- **Data Params**
+
+  `None`
+
+- **Success Response**
+  - code: 200 OK
+  - Content:
+    ```
+    {
+      "title": Title name,
+      "postings": [
+        {
+          "title": Title name,
+          "posting": ......
+        },
+        ...
+      ], 글감에 아직 글이 없으면 빈 리스트 []
+    }
+    ```
+
+- **Error Response**
+
+
+- Sample Call:
+
+- Notes: 
+
+## Read postings today
+오늘의 글감과 글 리스트
+
+- **URL**
+
+  /postings/today
+
+- **Method**
+
+  `GET`
+
+- **URL Params**
+
+  `None`
 
 - **Data Params**
 
@@ -123,11 +165,13 @@ filter 기능을 위해 필요.
   
   Code: 201 CREATED
 
+  Contents: 
+
 - Error Response
 - Sample Call:
 - Notes: 
 
-## admin_titles
+## admin_create_titles
 (관리자)글감 생성
 
 - **URL**
