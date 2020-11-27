@@ -1,13 +1,15 @@
 ## Posting
 > [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-titles) : 글감 List  
-> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#admin-create-titles) : 글감 생성  
-> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#admin-delete-titles) : 글감 삭제  
+
+> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#create-a-title) : 글감 생성  
+> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-a-title) : 글감 삭제  
+
 > [GET /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings) : 글감과 글들 보기  
 > [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings-today) : 오늘의 글감과 글들 보기  
 > [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#write-a-posting) : 글 쓰기   
-> [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings_one_posting) : 글 보기  
-> [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#update-postings) : 글 수정  
-> [DELETE /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-postings) : 글 삭제  
+> [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-a-posting) : 글 보기  
+> [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#update-a-posting) : 글 수정  
+> [DELETE /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-a-posting) : 글 삭제  
 
 ---
 
@@ -147,11 +149,41 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /posting  
+  /postings  
 
 - **Method**
 
   `POST`
+
+- URL Params
+
+  Optional: 
+  `query` : 글감 이름. 
+
+- Data Params
+
+  `None`
+
+- Success Response
+  
+  Code: 201 CREATED
+
+  Contents: 
+
+- Error Response
+- Sample Call:
+- Notes: 
+
+## Read a posting
+글쓰기. 
+
+- **URL**
+
+  /postings/{posting-id}  
+
+- **Method**
+
+  `GET`
 
 - URL Params
 
@@ -171,7 +203,66 @@ filter 기능을 위해 필요.
 - Sample Call:
 - Notes: 
 
-## admin_create_titles
+## Update a posting
+글 수정하기.
+
+- **URL**
+
+  /postings/{posting-id}  
+
+- **Method**
+
+  `PUT`
+
+- URL Params
+
+  `query` : 글감 이름. 없어도 글쓰기 가능. 
+
+- Data Params
+
+  `None`
+
+- Success Response
+  
+  Code: 201 CREATED
+
+  Contents: 
+
+- Error Response
+- Sample Call:
+- Notes: 
+
+## Delete a posting
+글 수정하기.
+
+- **URL**
+
+  /postings/{posting-id}  
+
+- **Method**
+
+  `PUT`
+
+- URL Params
+
+  `query` : 글감 이름. 없어도 글쓰기 가능. 
+
+- Data Params
+
+  `None`
+
+- Success Response
+  
+  Code: 201 CREATED
+
+  Contents: 
+
+- Error Response
+- Sample Call:
+- Notes: 
+
+
+## Create a title
 (관리자)글감 생성
 
 - **URL**
@@ -195,6 +286,35 @@ filter 기능을 위해 필요.
 - Success Response
   
   Code: 201 CREATED
+
+- Error Response
+- Sample Call:
+- Notes: 
+
+## Delete a title
+(관리자)글감 삭제
+
+- **URL**
+
+  /admin/titles  
+
+- **Method**
+
+  `DELETE`
+
+- URL Params
+  
+  **Required**:
+
+  `name`: 글감 이름
+
+- Data Params
+
+  `None`
+
+- Success Response
+  
+  Code: 200 OK
 
 - Error Response
 - Sample Call:
