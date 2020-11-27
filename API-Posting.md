@@ -191,7 +191,7 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /postings/{posting-id}  
+  /postings/{posting_id}  
 
 - **Method**
 
@@ -228,7 +228,7 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /postings/{posting-id}  
+  /postings/{posting_id}  
 
 - **Method**
 
@@ -265,7 +265,7 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /postings/{posting-id}  
+  /postings/{posting_id}  
 
 - **Method**
 
