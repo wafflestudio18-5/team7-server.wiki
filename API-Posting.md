@@ -149,7 +149,7 @@ filter 기능을 위해 필요.
 - Notes: 
 
 ## Write a posting
-글쓰기. 
+글 쓰기. 
 
 - **URL**
 
@@ -187,7 +187,7 @@ filter 기능을 위해 필요.
 - Notes: 
 
 ## Read a posting
-글쓰기. 
+글 읽기. 
 
 - **URL**
 
@@ -261,7 +261,7 @@ filter 기능을 위해 필요.
 - Notes: 
 
 ## Delete a posting
-글 수정하기.
+글 삭제하기.
 
 - **URL**
 
