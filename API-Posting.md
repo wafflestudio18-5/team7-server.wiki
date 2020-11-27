@@ -133,6 +133,7 @@ filter 기능을 위해 필요.
       "title": Title name,
       "postings": [
         {
+          "id": Posting id,
           "username": User name,
           "posting": Posting content,
           "created_at": Posting created_at,
@@ -175,6 +176,7 @@ filter 기능을 위해 필요.
   Contents:
   ``` 
     {
+      "id": Posting id,
       "titlename": Title name,
       "username": User name,
       "posting": Posting content,
@@ -212,6 +214,7 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
+    "id": Posting id,
     "titlename": Title name,
     "username": User name,
     "posting": Posting content,
@@ -249,6 +252,7 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
+    "id": Posting id,
     "titlename": Title name,
     "username": User name,
     "posting": Posting content,
