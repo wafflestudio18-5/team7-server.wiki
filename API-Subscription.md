@@ -10,7 +10,7 @@
 ###  Subscribe
 구독하기
 * URL   
-`/users/{user_id}/subscribe/`    
+`/users/{user_id}/subscribe`    
 * Method:   
 `POST`   
 * URL Params   
@@ -42,7 +42,7 @@
 ###  Unsubscribe
 구독취소
 * URL   
-`/users/{user_id}/unsubscribe/`    
+`/users/{user_id}/unsubscribe`    
 * Method:   
 `POST`   
 * URL Params   
@@ -75,7 +75,7 @@
 ###  구독 글 목록
 구독 메뉴의 메인페이지, 내가 구독한 작가들의 글들 최신순으로 나열   
 * URL   
-`/postings/subscribed/`   
+`/postings/subscribed`   
 * Method:   
 `GET`   
 * URL Params   
@@ -109,7 +109,7 @@
 ###  구독 작가 목록
 구독목록 - 내가 구독  
 * URL   
-`/users/subscribed/`    
+`/users/subscribed`    
 * Method:   
 `GET`   
 * URL Params   
@@ -140,7 +140,7 @@
 ###  나를 구독하는 구독자 목록
 구독목록 - 나를 구독  
 * URL   
-`/subscribers/`      
+`/subscribers`      
 * Method:   
 `GET`   
 * URL Params   
