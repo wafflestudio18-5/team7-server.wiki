@@ -1,13 +1,13 @@
 ## Posting
-> [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 List
-> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 생성
-> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 삭제
-> [GET /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings) : 글감 보기
-> [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings) : 글 쓰기 
-> [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 오늘의 글감 보기
-> [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings_one_posting) : 글 보기
-> [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 수정
-> [DELETE /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 삭제
+> [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 List  
+> [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 생성  
+> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글감 삭제  
+> [GET /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings) : 글감 보기  
+> [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings) : 글 쓰기   
+> [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 오늘의 글감 보기  
+> [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#postings_one_posting) : 글 보기  
+> [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 수정  
+> [DELETE /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#titles) : 글 삭제  
 
 ---
 
