@@ -4,7 +4,7 @@
 > [POST /users/logout](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#로그아웃) 로그아웃   
 > [GET /users/me](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보) 유저 정보(본인만 가능)   
 > [PUT /users/me](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보-업데이트) 유저 정보 업데이트(본인만 가능)   
-> [GET /postings/{user_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-포스팅) 유저 포스팅   
+> [GET /users/{user_id}/postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-포스팅) 유저 포스팅   
 ***
 ## 회원가입
 - **URL**  
