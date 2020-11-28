@@ -208,10 +208,12 @@ token을 invalidate합니다.
         "count": Number of postings,
         "postings": [
           {
-            "title": Title,
-            "content": Content,
-            "date_post": Posting date_post,
-            "last_changed": Postring last_changed,
+            "id": Posting id,
+            "titlename": Title name,
+            "username": User name,
+            "user_id" : User id,
+            "posting": Posting content,
+            "created_at": Posting created_at,
           },
           ...postings
         ]
