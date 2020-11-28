@@ -1,9 +1,8 @@
 ## User
 > [POST /users](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#회원가입) 회원가입   
 > [PUT /users/login](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#로그인) 로그인   
-> [POST /users/logout](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#로그아웃) 로그아웃   
 > [GET /users/me](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보) 유저 정보(본인만 가능)   
-> [GET /users/{user_id}] 유저 정보(다른 사람)   
+> [GET /users/{user_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보-ID) 유저 정보(모드 사람)   
 > [PUT /users/me](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보-업데이트) 유저 정보 업데이트(본인만 가능)   
 > [GET /users/{user_id}/postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-포스팅) 유저 포스팅   
 ***
@@ -108,11 +107,46 @@
       **Content**
       ```
       {
-        "id": user id
-        "username": User name,
+        "id": user id,
         "nickname": Nickname,
         "description": User description,
-        "first_posting": First Posting Time,
+        "first_posted_at": First Posting Time,
+      }
+      ```
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
+
+***
+## 유저 정보 ID   
+   
+- **URL**  
+
+  /users/{user_id}
+
+- **Method**  
+
+  `GET`
+
+- **URL Params**
+
+  None
+
+- **Data Params**
+  
+  **Required**:
+
+  None
+
+- **Success Response**
+    - **Code:** 200   
+      **Content**
+      ```
+      {
+        "id": user id,
+        "nickname": Nickname,
+        "description": User description,
+        "first_posted_at": First Posting Time,
       }
       ```
 - **Error Response**
@@ -147,10 +181,9 @@
       ```
       {
         "id": user id
-        "username": User name,
         "nickname": Nickname,
         "description": User description,
-        "first_posting": First Posting Time,
+        "first_posted_at": First Posting Time,
       }
       ```
 - **Error Response**
@@ -171,7 +204,7 @@
 
 - **URL Params**
 
-  `page` : page number
+  `cursor` `page_size`
 
 - **Data Params**
   
@@ -184,23 +217,21 @@
       **Content**
       ```
       {
-        "nickname": Nickname,
-        "description": User description,
-        "first_posting": First Posting Time,
-        "count": Number of postings,
         "postings": [
           {
+            writer: {
+              "id": User id,
+              "nickname": User nickname,
+            }
             "id": Posting id,
-            "titlename": Title name,
-            "username": User name,
-            "user_id" : User id,
-            "posting": Posting content,
+            "title": Title name,
+            "content": Posting content,
             "created_at": Posting created_at,
           },
           ...postings
         ]
-        "next": Next Page number (Null if there is no next page)
-        "previous": Previous Page number (Null if there is no previous page)
+        "has_next": Boolean,
+        "cursor": String?
       }
       ```
 - **Error Response**
