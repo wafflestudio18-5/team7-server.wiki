@@ -13,10 +13,8 @@
 `POST`   
 * URL Params   
 `None`   
-* Data Params   
-**Required:**   
-담아갈 글       
-    `posting_id`   
+* Data Params.  
+      
 * Success Response:   
     * Code: 201    
       Content:   
@@ -78,7 +76,7 @@
 * Method:   
 `GET`   
 * URL Params   
-`page`   
+`cursor, page_size`   
 * Data Params   
 `None`  
   
@@ -96,7 +94,8 @@
               },
               ...
           ],(담아온 글이 없는 경우 [])  
-           "exists_more": Boolean   
+           "has_next": Boolean,
+           "cursor": String?(값이 있을 수도 있고 없을 수도 있다.)   
       }   
       ```
 * Error Response:
