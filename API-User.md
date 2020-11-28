@@ -4,7 +4,7 @@
 > [POST /users/logout](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#로그아웃) 로그아웃   
 > [GET /users/me](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보) 유저 정보(본인만 가능)   
 > [PUT /users/me](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보-업데이트) 유저 정보 업데이트(본인만 가능)   
-> [GET /users/{user_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-정보-ID) 유저 정보 ID   
+> [GET /postings/{user_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-User#유저-포스팅) 유저 포스팅   
 ***
 ## 회원가입
 - **URL**  
@@ -176,12 +176,12 @@ token을 invalidate합니다.
 - **Notes**: 
 
 ***
-## 유저 정보 ID   
+## 유저 포스팅   
 유저의 nickname, description, 공개된 포스팅들을 반환합니다.   
    
 - **URL**  
 
-  /users/{user_id}
+  /postings/{user_id}
 
 - **Method**  
 
