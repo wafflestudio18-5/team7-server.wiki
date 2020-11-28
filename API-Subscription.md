@@ -16,24 +16,11 @@
 * URL Params   
 `None`   
 * Data Params   
-**Required:**   
-내가 구독하려는 writer(User)의       
-    `{user_id}` #글 작성자(피구독자)   
+  
 * Success Response:   
-    * Code: 201    
+    * Code: 200    
       Content:   
-      ```
-      {
-          "writers": [
-              {
-                  "id": User id,
-                  "username": User username,
-                  "description": User description,
-              },
-              ...
-          ],(구독하는 writer(User)가 없는 경우 [])
-      }
-      ```
+      
 * Error Response:
 * Sample Call:
 * Notes:   
@@ -48,24 +35,11 @@
 * URL Params   
 `None`   
 * Data Params   
-**Required:**   
-구독 취소하려는 writer(User)의     
-    `user_id` #글 작성자(피구독자)   
+   
 * Success Response:   
     * Code: 200    
       Content:   
-      ```
-      {
-          "writers": [
-              {
-                  "id": User id,
-                  "username": User username,
-                  "description": User description,
-              },
-              ...
-          ],(구독하는 작가(User)가 없는 경우 [])
-      }
-      ```
+      
 * Error Response:
 * Sample Call:
 * Notes:   
