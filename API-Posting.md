@@ -179,14 +179,13 @@ filter 기능을 위해 필요.
 
 - Data Params
 
-  `Content`
-  ```
-  {
-    title:
-    content:
-    alignment: [왼쪽/ 중앙]
-  }
-  ```
+  `Content`: 
+    ```
+    {
+      "content": Posting content,
+      "alignment": [왼쪽/ 중앙 정렬]
+    }
+    ```
 
 - Success Response
   
@@ -275,14 +274,13 @@ filter 기능을 위해 필요.
 
 - Data Params
 
-  `Content` :
-  ```
-  {
-    title:
-    content:
-    alignment: [왼쪽/ 중앙]
-  }
-  ```
+  `Content`: 
+    ```
+    {
+      "content": Posting content,
+      "alignment": [왼쪽/ 중앙 정렬]
+    }
+    ```
 
 - Success Response
   
