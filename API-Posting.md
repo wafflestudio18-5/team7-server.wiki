@@ -78,7 +78,7 @@ filter 기능을 위해 필요.
 
   **Required**:
 
-  `query` URL Param (글감 이름)
+  `query`:String - URL Param (글감 이름)
 
 - **Data Params**
 
