@@ -106,7 +106,12 @@ filter 기능을 위해 필요.
 
 - **Error Response**
   Code: 400   
-  Contents: {"error": "the title does not exist"}
+  Contents: 
+  ```
+  {
+    "error": "the title does not exist"
+  }
+  ```
 
 - Sample Call:
 
@@ -208,7 +213,12 @@ filter 기능을 위해 필요.
 
 - **Error Response**
   Code: 400   
-  Contents: {"error": "the title does not exist"}
+  Contents: 
+  ```
+  {
+    "error": "the title does not exist"
+  }
+  ```
 
 - Sample Call:
 - Notes: 
@@ -253,7 +263,12 @@ filter 기능을 위해 필요.
 
 - Error Response
   Code: 401 UNAUTHORIZED
-  Content: {"error": "access denied"}
+  Content: 
+  ```
+  {
+    "error": "access denied"
+  }
+  ```
 
 - Sample Call:
 - Notes: 
@@ -305,7 +320,12 @@ filter 기능을 위해 필요.
 
   Code: 401 UNAUTHORIZED
 
-  Content: {"error": "The user has no access to update the posting"}
+  Contents: 
+  ```
+  {
+    "error": "The user has no access to update the posting"
+  }
+  ```
 
 - Sample Call:
 - Notes: 
@@ -372,7 +392,12 @@ filter 기능을 위해 필요.
 
   Code: 401 UNAUTHORIZED
 
-  Content: {"error": "The user is not admin"}
+  Content: 
+  ```
+  {
+    "error": "The user is not admin"
+  }
+  ```
 
 - Sample Call:
 - Notes: 
@@ -406,7 +431,12 @@ filter 기능을 위해 필요.
 
   Code: 401 UNAUTHORIZED
 
-  Content: {"error": "The user is not admin"}
+  Content: 
+  ```
+  {
+    "error": "The user is not admin"
+  }
+  ```
 
 - Sample Call:
 - Notes: 
