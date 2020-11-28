@@ -27,15 +27,15 @@
 - **URL Params**
 filter 기능을 위해 필요. 
 
-  `time`:StringChoice[day, week, month]. 오늘/이번주/이번달. 없으면 전체
+  `time`:["day", "week", "month"]. 오늘/이번주/이번달. 없으면 전체
 
-  `order`:StringChoice["earlist", "most_read"]. 없으면 가장 최근 것부터. 
+  `order`:["earlist", "most_read"]. 없으면 가장 최근 것부터. 
 
-  `official`:Boolean - 공식 글 / 전체 글. 
+  `official` - 공식 글 / 전체 글. 
 
-  `query`:String - 이름으로 글감 검색할 때 사용.
+  `query` - 이름으로 글감 검색할 때 사용.
 
-  `cursor`:String, `pageSize`:Int
+  `cursor`, `pageSize`
 
 - **Data Params**
   
@@ -78,7 +78,7 @@ filter 기능을 위해 필요.
 
   **Required**:
 
-  `query`:String - URL Param (글감 이름)
+  `query`: URL Param (글감 이름)
 
 - **Data Params**
 
@@ -89,12 +89,11 @@ filter 기능을 위해 필요.
   - Content:
     ```
     {
-      "title": {
-        "titlename": 
-      },
+      "title": Title title,
       "postings": [
         {
-          "username": User name,
+          "id": Posting id,
+          "username": User username,
           "posting": Posting content,
           "created_at": Posting created_at,
         },
