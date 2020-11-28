@@ -10,7 +10,7 @@
 > [GET /postings/{user_id}]() : 특정 작가 글들 읽기? 조승한님께 질문  
 
 > [POST /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#create-a-title) : 글감 생성  
-> [DELETE /admin/titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-a-title) : 글감 삭제  
+> [DELETE /admin/titles/{titles_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#delete-a-title) : 글감 삭제  
 
 ---
 
