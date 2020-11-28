@@ -30,7 +30,13 @@
       **Content**
       ```
       {
-        "auth_token": "TOKEN"
+        "user": {
+          "id": user id,
+          "nickname": Nickname,
+          "description": User description,
+          "first_posted_at": First Posting Time,
+        }
+        "access_token": String
       }
       ```
 - **Error Response**
@@ -62,39 +68,14 @@
       **Content**
       ```
       {
-        "auth_token": "TOKEN"
+        "user": {
+          "id": user id,
+          "nickname": Nickname,
+          "description": User description,
+          "first_posted_at": First Posting Time,
+        }
+        "access_token": String
       }
-      ```
-- **Error Response**
-- **Sample Call**:
-- **Notes**: 
-
-***
-## 로그아웃   
-token을 invalidate합니다.   
-- **URL**  
-
-  /users/logout
-
-- **Method**  
-
-  `POST`
-
-- **URL Params**
-
-  None
-
-- **Data Params**
-  
-  **Required**:
-
-  None
-
-- **Success Response**
-    - **Code:** 200   
-      **Content**
-      ```
-      null
       ```
 - **Error Response**
 - **Sample Call**:
