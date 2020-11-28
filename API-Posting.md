@@ -27,11 +27,11 @@
 - **URL Params**
 filter 기능을 위해 필요. 
 
-  `time`:["day", "week", "month"]. 오늘/이번주/이번달. 없으면 전체
+  `time`:["day", "week", "month"]. 전체(default)/오늘/이번 주/이번 달
 
-  `order`:["earlist", "most_read"]. 없으면 가장 최근 것부터. 
+  `order`:["oldest", "most_read"]. 최근의(default)/처음부터/많이 쓰인
 
-  `official` - 공식 글 / 전체 글. 
+  `official` - 모든 글감/공식 글감 
 
   `query` - 이름으로 글감 검색할 때 사용.
 
@@ -50,8 +50,7 @@ filter 기능을 위해 필요.
       "titles": [
         {
           "id": Title id,
-          "titlename": Title name,
-          
+          "name": Title name,
         },
         ...
       ], (없으면 [])
@@ -68,7 +67,7 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /postings
+  /titles/{title_id}/postings
 
 - **Method**
 
@@ -76,9 +75,7 @@ filter 기능을 위해 필요.
 
 - **URL Params**
 
-  **Required**:
 
-  `query`: URL Param (글감 이름)
 
 - **Data Params**
 
@@ -89,12 +86,15 @@ filter 기능을 위해 필요.
   - Content:
     ```
     {
-      "title": Title title,
       "postings": [
         {
-          "id": Posting id,
-          "username": User username,
-          "posting": Posting content,
+          "writer": { 
+            "id": User id,
+            "nickname": User nickname,
+          }
+
+          "id":  Posting id,
+          "content": Posting content,
           "created_at": Posting created_at,
         },
         ...
@@ -105,7 +105,7 @@ filter 기능을 위해 필요.
     ```
 
 - **Error Response**
-  Code: 401 BAD REQUEST   
+  Code: 400   
   Contents: {"error": "the title does not exist"}
 
 - Sample Call:
@@ -140,8 +140,8 @@ filter 기능을 위해 필요.
       "postings": [
         {
           "id": Posting id,
-          "username": User name,
-          "posting": Posting content,
+          "user":{ .. }
+          "content": Posting content,
           "created_at": Posting created_at,
         },
         ...
