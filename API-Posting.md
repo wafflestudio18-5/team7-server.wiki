@@ -274,7 +274,7 @@ filter 기능을 위해 필요.
 
 - **Method**
 
-  `PUT`
+  `DELETE`
 
 - URL Params
 
