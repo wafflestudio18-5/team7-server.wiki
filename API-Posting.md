@@ -170,12 +170,19 @@ filter 기능을 위해 필요.
 
 - URL Params
 
-  Optional: 
+  Required: 
   `query` : 글감 이름. 
 
 - Data Params
 
-  `None`
+  `Content`
+```
+{
+  title:
+  content:
+  alignment: [왼쪽/ 중앙]
+}
+```
 
 - Success Response
   
@@ -186,8 +193,8 @@ filter 기능을 위해 필요.
     {
       "id": Posting id,
       "titlename": Title name,
-      "username": User name,
-      "posting": Posting content,
+      "user":{}
+      "content": Posting content,
       "created_at": Posting created_at,
     }
   ```
@@ -209,15 +216,13 @@ filter 기능을 위해 필요.
 
 - URL Params
 
-  `query` : 글감 이름. 없어도 글쓰기 가능. 
-
 - Data Params
 
   `None`
 
 - Success Response
   
-  Code: 201 CREATED
+  Code: 200 OK
 
   Contents: 
   ```
@@ -247,7 +252,6 @@ filter 기능을 위해 필요.
 
 - URL Params
 
-  `query` : 글감 이름. 없어도 글쓰기 가능. 
 
 - Data Params
 
@@ -269,6 +273,8 @@ filter 기능을 위해 필요.
   ```
 
 - Error Response
+
+ 401 👍 
 - Sample Call:
 - Notes: 
 
@@ -298,6 +304,7 @@ filter 기능을 위해 필요.
   Contents: `None`
 
 - Error Response
+
 - Sample Call:
 - Notes: 
 
@@ -315,12 +322,12 @@ filter 기능을 위해 필요.
 
 - URL Params
   
-  **Required**:
-
-  `name`: 글감 이름
+  
 
 - Data Params
+**Required**:
 
+  `name`: 글감 이름
   `None`
 
 - Success Response
