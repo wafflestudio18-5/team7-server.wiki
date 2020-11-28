@@ -30,7 +30,7 @@ filter 기능을 위해 필요.
 
   `order`:["oldest", "most_read"]. 최근의(default)/처음부터/많이 쓰인
 
-  `official` - 모든 글감/공식 글감 
+  `official`:["false", "true"]. 모든 글감(default)/공식 글감 
 
   `query` - 이름으로 글감 검색할 때 사용.
 
@@ -74,7 +74,7 @@ filter 기능을 위해 필요.
 
 - **URL Params**
 
-
+  `None`
 
 - **Data Params**
 
@@ -94,6 +94,7 @@ filter 기능을 위해 필요.
 
           "id":  Posting id,
           "content": Posting content,
+          "alignemnt": Posting alignment,
           "created_at": Posting created_at,
         },
         ...
@@ -139,8 +140,12 @@ filter 기능을 위해 필요.
       "postings": [
         {
           "id": Posting id,
-          "user":{ .. }
+          "writer": { 
+            "id": User id,
+            "nickname": User nickname,
+          }
           "content": Posting content,
+          "alignemnt": Posting alignment,
           "created_at": Posting created_at,
         },
         ...
@@ -175,13 +180,13 @@ filter 기능을 위해 필요.
 - Data Params
 
   `Content`
-```
-{
-  title:
-  content:
-  alignment: [왼쪽/ 중앙]
-}
-```
+  ```
+  {
+    title:
+    content:
+    alignment: [왼쪽/ 중앙]
+  }
+  ```
 
 - Success Response
   
@@ -191,14 +196,21 @@ filter 기능을 위해 필요.
   ``` 
     {
       "id": Posting id,
-      "titlename": Title name,
-      "user":{}
+      "title": Title name,
+      "writer": { 
+        "id": User id,
+        "nickname": User nickname,
+      }, 
       "content": Posting content,
+      "alignemnt": Posting alignment,
       "created_at": Posting created_at,
-    }
+    },
   ```
 
-- Error Response
+- **Error Response**
+  Code: 400   
+  Contents: {"error": "the title does not exist"}
+
 - Sample Call:
 - Notes: 
 
@@ -215,6 +227,8 @@ filter 기능을 위해 필요.
 
 - URL Params
 
+  `None`
+
 - Data Params
 
   `None`
@@ -227,14 +241,21 @@ filter 기능을 위해 필요.
   ```
   {
     "id": Posting id,
-    "titlename": Title name,
-    "username": User name,
-    "posting": Posting content,
+    "title": Title name,
+    "writer": { 
+      "id": User id,
+      "nickname": User nickname,
+    }, 
+    "content": Posting content,
+    "alignemnt": Posting alignment,
     "created_at": Posting created_at,
   }
   ```
 
 - Error Response
+  Code: 401 UNAUTHORIZED
+  Content: {"error": "access denied"}
+
 - Sample Call:
 - Notes: 
 
@@ -254,7 +275,14 @@ filter 기능을 위해 필요.
 
 - Data Params
 
-  `None`
+  `Content` :
+  ```
+  {
+    title:
+    content:
+    alignment: [왼쪽/ 중앙]
+  }
+  ```
 
 - Success Response
   
@@ -264,16 +292,23 @@ filter 기능을 위해 필요.
   ```
   {
     "id": Posting id,
-    "titlename": Title name,
-    "username": User name,
-    "posting": Posting content,
+    "title": Title name,
+    "writer": { 
+      "id": User id,
+      "nickname": User nickname,
+    }, 
+    "content": Posting content,
+    "alignemnt": Posting alignment,
     "created_at": Posting created_at,
   }
   ```
 
 - Error Response
 
- 401 👍 
+  Code: 401 UNAUTHORIZED
+
+  Content: {"error": "The user has no access to update the posting"}
+
 - Sample Call:
 - Notes: 
 
@@ -320,14 +355,14 @@ filter 기능을 위해 필요.
   `POST`
 
 - URL Params
-  
-  
+  `None`
 
 - Data Params
-**Required**:
 
-  `name`: 글감 이름
-  `None`
+  **Required**:  
+  
+    `name`: String(title name)
+
 
 - Success Response
   
@@ -336,6 +371,11 @@ filter 기능을 위해 필요.
   Contents: `None`
 
 - Error Response
+
+  Code: 401 UNAUTHORIZED
+
+  Content: {"error": "The user is not admin"}
+
 - Sample Call:
 - Notes: 
 
@@ -344,7 +384,7 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /admin/titles  
+  /admin/titles/{titles_id}  
 
 - **Method**
 
@@ -352,9 +392,7 @@ filter 기능을 위해 필요.
 
 - URL Params
   
-  **Required**:
-
-  `name`: 글감 이름
+  `None`
 
 - Data Params
 
@@ -367,5 +405,10 @@ filter 기능을 위해 필요.
   Contents: `None`
 
 - Error Response
+
+  Code: 401 UNAUTHORIZED
+
+  Content: {"error": "The user is not admin"}
+
 - Sample Call:
 - Notes: 
