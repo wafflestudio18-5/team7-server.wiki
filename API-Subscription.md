@@ -16,11 +16,10 @@
 * URL Params   
 `None`   
 * Data Params   
-  
+`None`  
 * Success Response:   
     * Code: 200    
-      Content:   
-      
+      Content:         
 * Error Response:
 * Sample Call:
 * Notes:   
@@ -35,11 +34,10 @@
 * URL Params   
 `None`   
 * Data Params   
-   
+`None`   
 * Success Response:   
     * Code: 200    
-      Content:   
-      
+      Content:         
 * Error Response:
 * Sample Call:
 * Notes:   
@@ -53,7 +51,7 @@
 * Method:   
 `GET`   
 * URL Params   
-`page`
+`cursor, page_size`
 * Data Params   
 `None`   
 * Success Response:   
@@ -71,7 +69,8 @@
               },
               ...
           ],(구독하는 작가의 글들이 없는 경우 [])
-           "exists_more": Boolean
+           "has_next": Boolean,
+           "cursor": String?(값이 있을 수도 있고 없을 수도 있음)
       }
       ```
 * Error Response:
@@ -87,7 +86,7 @@
 * Method:   
 `GET`   
 * URL Params   
-`None`   
+`cursor, page_size`   
 * Data Params   
 `None`   
 * Success Response:   
@@ -103,6 +102,8 @@
               },
               ...
           ],(구독하는 작가(User)가 없는 경우 [])
+          "has_next": Boolean,
+          "cursor": String?(값이 있을 수도 있고 없을 수도 있음)
       }
       ```
 * Error Response:
@@ -118,7 +119,7 @@
 * Method:   
 `GET`   
 * URL Params   
-`None`   
+`cursor, page_size`  
 * Data Params   
 `None`   
 * Success Response:   
@@ -134,6 +135,8 @@
               },
               ...
           ],(나를 구독하는 User가 없는 경우 [])
+          "has_next": Boolean,
+          "cursor": String?(값이 있을 수도 있고 없을 수도 있음)
       }
       ```
 * Error Response:
