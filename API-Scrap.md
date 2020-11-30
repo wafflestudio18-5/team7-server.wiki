@@ -16,21 +16,8 @@
 * Data Params.  
       
 * Success Response:   
-    * Code: 201    
-      Content:   
-      ```
-      {
-          "stored_postings": [
-              {
-                  "id": Posting id,
-                  "title": Tilte titlename,
-                  "content": Posting content,        
-                  "scrapped_at": Scrap created_at,
-              },
-              ...
-          ],(담아온 글이 없는 경우 [])
-      }
-      ```
+    * Code: 200    
+      Content:               
 * Error Response:
 * Sample Call:
 * Notes:   
@@ -45,25 +32,10 @@
 * URL Params   
 `None`   
 * Data Params   
-**Required:**   
- 담아온 글에서 삭제할 Posting       
-    `posting_id`   
+`None`
 * Success Response:   
     * Code: 200    
-      Content:   
-      ```
-      {
-          "stored_postings": [
-              {
-                  "id": Posting id,
-                  "title": Tilte titlename,
-                  "content": Posting content,       
-                  "scrapped_at": Scrap created_at,
-              },
-              ...
-          ],(담아온 글이 없는 경우 [])
-      }
-      ```
+      Content:         
 * Error Response:
 * Sample Call:
 * Notes:   
