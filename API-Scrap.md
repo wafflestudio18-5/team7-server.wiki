@@ -14,7 +14,7 @@
 * URL Params   
 `None`   
 * Data Params.  
-      
+`None`      
 * Success Response:   
     * Code: 200    
       Content:               
@@ -67,7 +67,7 @@
               ...
           ],(담아온 글이 없는 경우 [])  
            "has_next": Boolean,
-           "cursor": String?(값이 있을 수도 있고 없을 수도 있다.)   
+           "cursor": String?(값이 있을 수도 있고 없을 수도 있음)   
       }   
       ```
 * Error Response:
