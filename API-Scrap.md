@@ -42,7 +42,13 @@
 * Success Response:   
     * Code: 200    
       Content:         
-* Error Response:
+* Error Response:   
+    * 존재하지 않는 게시글(담아온 글 삭제 전에 게시글 자체가 삭제된 경우) 어떻게 처리할지 
+      Code: ?   
+      Content:
+          ```
+            존재하지 않는 게시글
+          ```
 * Sample Call:
 * Notes:   
 ***
