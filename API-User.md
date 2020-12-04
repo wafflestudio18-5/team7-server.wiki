@@ -39,7 +39,19 @@
         "access_token": String
       }
       ```
-- **Error Response**
+- **Error Response**   
+    - 페이스북 토큰이 유효하지 않은 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {"error": "invalid token"}
+      ```
+    - 닉네임이 중복된 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {"error": "Nickname duplicate"}
+      ```
 - **Sample Call**:
 - **Notes**: 
 
@@ -77,8 +89,14 @@
         "access_token": String
       }
       ```
-- **Error Response**
-- **Sample Call**:
+- **Error Response** 
+    - 페이스북 토큰이 유효하지 않은 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {"error": "invalid token"}
+      ```
+- **Sample Call**: 
 - **Notes**: 
 
 ***
@@ -150,6 +168,12 @@
       }
       ```
 - **Error Response**
+    - 해당 id의 user가 존재하지 않는 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {"error": "id invalid"}
+      ```
 - **Sample Call**:
 - **Notes**: 
 
@@ -187,6 +211,12 @@
       }
       ```
 - **Error Response**
+    - 닉네임이 중복된 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {"error": "Nickname duplicate"}
+      ```
 - **Sample Call**:
 - **Notes**: 
 
@@ -229,11 +259,17 @@
             "created_at": Posting created_at,
           },
           ...postings
-        ]
+        ] (없으면 빈 list)
         "has_next": Boolean,
         "cursor": String?
       }
       ```
 - **Error Response**
+    - 해당 id의 user가 존재하지 않는 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {"error": "id invalid"}
+      ```
 - **Sample Call**:
 - **Notes**: 
