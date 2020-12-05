@@ -104,12 +104,22 @@ filter 기능을 위해 필요.
     }
     ```
 
-- **Error Response**
+- **Error Response** 
+
   Code: 400   
   Contents: 
   ```
   {
     "error": "the title does not exist"
+  }
+  ```
+  or
+
+  Code: 401   
+  Contents: 
+  ```
+  {
+    "error": "the user is not authorized"
   }
   ```
 
