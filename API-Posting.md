@@ -110,7 +110,8 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "error": "the title does not exist"
+    "errorcode": "20002",
+    "message": "the title does not exist"
   }
   ```
   or
@@ -119,7 +120,8 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "error": "the user is not authorized"
+    "errorcode": "20001",
+    "message": "the user is not authorized"
   }
   ```
 
@@ -226,7 +228,8 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "error": "the title does not exist"
+    "errorcode": 20002,
+    "message": "the title does not exist"
   }
   ```
 
@@ -276,7 +279,8 @@ filter 기능을 위해 필요.
   Content: 
   ```
   {
-    "error": "access denied"
+    "errorcode": 20001,
+    "message": "user has no access"
   }
   ```
 
@@ -333,7 +337,8 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "error": "The user has no access to update the posting"
+    "errorcode": 20001
+    "message": "The user has no access to update the posting"
   }
   ```
 
@@ -405,7 +410,8 @@ filter 기능을 위해 필요.
   Content: 
   ```
   {
-    "error": "The user is not admin"
+    "errorcode": 20001,
+    "message": "The user is not admin"
   }
   ```
 
@@ -444,7 +450,8 @@ filter 기능을 위해 필요.
   Content: 
   ```
   {
-    "error": "The user is not admin"
+    "errorcode": 20001,
+    "message": "The user is not admin"
   }
   ```
 

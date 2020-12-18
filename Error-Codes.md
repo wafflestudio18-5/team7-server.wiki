@@ -6,6 +6,8 @@
 
 20000: Postings
 
+20001: User가 권한이 없음
+20002: title 이 없음
 
 30000: Subscriptions
 
