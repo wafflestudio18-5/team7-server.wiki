@@ -33,7 +33,7 @@
         "user": {
           "id": user id,
           "nickname": Nickname,
-          "description": User description,
+          "description": User description(String 빈 문자열(default) 가능),
           "first_posted_at": First Posting Time,
         }
         "access_token": String
@@ -44,7 +44,10 @@
       **Code:** 400   
       **Content**
       ```
-      {"error": "invalid token"}
+      {   
+        "code" : "10000",   
+        "error": "invalid token"   
+      }
       ```
     - 닉네임이 중복된 경우   
       **Code:** 400   
@@ -83,7 +86,7 @@
         "user": {
           "id": user id,
           "nickname": Nickname,
-          "description": User description,
+          "description": User description(String 빈 문자열(default) 가능),
           "first_posted_at": First Posting Time,
         }
         "access_token": String
