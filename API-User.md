@@ -53,7 +53,10 @@
       **Code:** 400   
       **Content**
       ```
-      {"error": "Nickname duplicate"}
+      {   
+        "code" : "10001",   
+        "error": "Nickname duplicate"   
+      }
       ```
 - **Sample Call**:
 - **Notes**: 
@@ -97,7 +100,19 @@
       **Code:** 400   
       **Content**
       ```
-      {"error": "invalid token"}
+      {   
+        "code" : "10000",   
+        "error": "invalid token"   
+      }
+      ```
+    - 닉네임이 중복된 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {   
+        "code" : "10001",   
+        "error": "Nickname duplicate"   
+      }
       ```
 - **Sample Call**: 
 - **Notes**: 
@@ -175,7 +190,10 @@
       **Code:** 400   
       **Content**
       ```
-      {"error": "id invalid"}
+      {   
+        "code" : "10002"
+        "error": "id invalid"   
+      }   
       ```
 - **Sample Call**:
 - **Notes**: 
@@ -218,7 +236,10 @@
       **Code:** 400   
       **Content**
       ```
-      {"error": "Nickname duplicate"}
+      {   
+        "code" : "10001",   
+        "error": "Nickname duplicate"   
+      }
       ```
 - **Sample Call**:
 - **Notes**: 
@@ -272,7 +293,10 @@
       **Code:** 400   
       **Content**
       ```
-      {"error": "id invalid"}
+      {   
+        "code" : "10002"
+        "error": "id invalid"   
+      }   
       ```
 - **Sample Call**:
 - **Notes**: 
