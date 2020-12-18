@@ -45,7 +45,7 @@
       **Content**
       ```
       {   
-        "code" : "10000",   
+        "code": "10001",   
         "error": "invalid token"   
       }
       ```
@@ -54,7 +54,7 @@
       **Content**
       ```
       {   
-        "code" : "10001",   
+        "code": "10002",   
         "error": "Nickname duplicate"   
       }
       ```
@@ -101,7 +101,7 @@
       **Content**
       ```
       {   
-        "code" : "10000",   
+        "code": "10001",   
         "error": "invalid token"   
       }
       ```
@@ -110,7 +110,7 @@
       **Content**
       ```
       {   
-        "code" : "10001",   
+        "code" : "10002",   
         "error": "Nickname duplicate"   
       }
       ```
@@ -191,7 +191,7 @@
       **Content**
       ```
       {   
-        "code" : "10002"
+        "code": "10003"
         "error": "id invalid"   
       }   
       ```
@@ -237,7 +237,7 @@
       **Content**
       ```
       {   
-        "code" : "10001",   
+        "code": "10002",   
         "error": "Nickname duplicate"   
       }
       ```
@@ -294,7 +294,7 @@
       **Content**
       ```
       {   
-        "code" : "10002"
+        "code": "10003"
         "error": "id invalid"   
       }   
       ```
