@@ -4,7 +4,6 @@
 10002: nickname이 중복됨   
 10003: 해당 id의 user가 존재하지 않음   
 
-
 20000: Postings
 
 
