@@ -45,8 +45,8 @@
       **Content**
       ```
       {   
-        "code": "10001",   
-        "error": "invalid token"   
+        "errorcode": "10001",   
+        "message": "invalid token"   
       }
       ```
     - 닉네임이 중복된 경우   
@@ -54,8 +54,8 @@
       **Content**
       ```
       {   
-        "code": "10002",   
-        "error": "Nickname duplicate"   
+        "errorcode": "10002",   
+        "message": "Nickname duplicate"   
       }
       ```
 - **Sample Call**:
@@ -101,8 +101,8 @@
       **Content**
       ```
       {   
-        "code": "10001",   
-        "error": "invalid token"   
+        "errorcode": "10001",   
+        "message": "invalid token"   
       }
       ```
     - 닉네임이 중복된 경우   
@@ -110,8 +110,8 @@
       **Content**
       ```
       {   
-        "code" : "10002",   
-        "error": "Nickname duplicate"   
+        "errorcode" : "10002",   
+        "message": "Nickname duplicate"   
       }
       ```
 - **Sample Call**: 
@@ -191,8 +191,8 @@
       **Content**
       ```
       {   
-        "code": "10003"
-        "error": "id invalid"   
+        "errorcode": "10003"
+        "message": "id invalid"   
       }   
       ```
 - **Sample Call**:
@@ -237,8 +237,8 @@
       **Content**
       ```
       {   
-        "code": "10002",   
-        "error": "Nickname duplicate"   
+        "errorcode": "10002",   
+        "message": "Nickname duplicate"   
       }
       ```
 - **Sample Call**:
@@ -294,8 +294,8 @@
       **Content**
       ```
       {   
-        "code": "10003"
-        "error": "id invalid"   
+        "errorcode": "10003"
+        "message": "id invalid"   
       }   
       ```
 - **Sample Call**:
