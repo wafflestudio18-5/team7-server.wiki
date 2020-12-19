@@ -111,7 +111,7 @@ filter 기능을 위해 필요.
   ```
   {
     "errorcode": "20002",
-    "message": "the title does not exist"
+    "message": "The title does not exist"
   }
   ```
   or
@@ -229,7 +229,7 @@ filter 기능을 위해 필요.
   ```
   {
     "errorcode": 20002,
-    "message": "the title does not exist"
+    "message": "The title does not exist"
   }
   ```
 
@@ -280,9 +280,19 @@ filter 기능을 위해 필요.
   ```
   {
     "errorcode": 20001,
-    "message": "user has no access"
+    "message": "User has no access"
   }
   ```
+  or
+  Code: 400 BAD REQUEST
+  Content: 
+  ```
+  {
+    "errorcode": 20003,
+    "message": "Posting ID does not exist"
+  }
+  ```
+
 
 - Sample Call:
 - Notes: 
