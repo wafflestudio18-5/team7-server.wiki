@@ -24,10 +24,19 @@
       Content:   
       ```
              {
-                 "errorcode": "40001",
-                 "message": "posting does not exist"
+                 "errorcode": "20003",
+                 "message": "Posting does not exist"
              }
-      ``` 
+      ```    
+    * 이미 담아간(스크랩한) 글에 대한 담아가기 요청   
+      Code: 400      
+      Content:   
+      ```
+             {
+                 "errorcode": "40001",
+                 "message": "Posting is already scrapped"
+             }
+      ```
 * Sample Call:
 * Notes:   
 ***
@@ -45,7 +54,16 @@
 * Success Response:   
     * Code: 200    
       Content:         
-* Error Response:   
+* Error Response:
+    * 담지 않은(스크랩하지 않은) 글에 대한 담기취소 요청   
+      Code: 400      
+      Content:   
+      ```
+             {
+                 "errorcode": "40002",
+                 "message": "Posting is not scrapped"
+             }
+      ```   
 * Sample Call:
 * Notes:   
 ***
