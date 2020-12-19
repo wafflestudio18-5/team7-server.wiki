@@ -20,10 +20,13 @@
       Content:               
 * Error Response:   
     * 존재하지 않는 게시글(담아가기 전에 게시글이 삭제된 경우)
-      Code: 404   
+      Code: 400   
       Content:
           ```
-            존재하지 않는 게시글
+          {
+            "errorcode": "40001",
+            "message"  : "does not exist"
+          }
           ```
 * Sample Call:
 * Notes:   
