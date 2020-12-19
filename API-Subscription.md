@@ -21,7 +21,8 @@
     * Code: 200    
       Content:         
 * Error Response:
-    * Code: 400   
+    * 존재하지 않는 유저     
+      Code: 400   
       Content:
       ```
          {
@@ -29,12 +30,13 @@
              "message": "User does not exist"
          }
       ```
-    * Code: 400   
+    * 이미 구독한 User에 대한 구독 요청     
+      Code: 400   
       Content:
       ```
          {
-             "errorcode": "10003",
-             "message": "User does not exist"
+             "errorcode": "30001",
+             "message": "User is already subscribed"
          }
       ```
 * Sample Call:
@@ -54,7 +56,16 @@
 * Success Response:   
     * Code: 200    
       Content:         
-* Error Response:
+* Error Response:   
+    * 구독하고 있지 않은 User에 대한 구독취소 요청     
+      Code: 400   
+      Content:
+      ```
+         {
+             "errorcode": "30002",
+             "message": "User is not subscribed"
+         }
+      ```
 * Sample Call:
 * Notes:   
 
