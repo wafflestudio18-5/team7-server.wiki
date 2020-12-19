@@ -233,6 +233,17 @@ filter 기능을 위해 필요.
     "message": "The title does not exist"
   }
   ```
+  
+  or
+
+  Code: 400   
+  Contents: 
+  ```
+  {
+    "errorcode": 20003,
+    "message": "Content is empty"
+  }
+  ```
 
 - Sample Call:
 - Notes: 
@@ -352,8 +363,18 @@ filter 기능을 위해 필요.
     "message": "User is not authorized"
 
   }
-  ```
+  ```  
 
+  or
+
+  Code: 400   
+  Contents: 
+  ```
+  {
+    "errorcode": 20003,
+    "message": "Content is empty"
+  }
+  ```
 - Sample Call:
 - Notes: 
 
@@ -427,6 +448,16 @@ filter 기능을 위해 필요.
   }
   ```
 
+  or
+
+  Code: 400   
+  Contents: 
+  ```
+  {
+    "errorcode": 20003,
+    "message": "Title name is empty"
+  }
+  ```
 - Sample Call:
 - Notes: 
 
