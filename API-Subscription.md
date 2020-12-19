@@ -25,8 +25,16 @@
       Content:
       ```
          {
-             "errorcode": "",
-             "message": "user does not exist"
+             "errorcode": "10003",
+             "message": "User does not exist"
+         }
+      ```
+    * Code: 400   
+      Content:
+      ```
+         {
+             "errorcode": "10003",
+             "message": "User does not exist"
          }
       ```
 * Sample Call:
