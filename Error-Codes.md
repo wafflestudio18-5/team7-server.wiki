@@ -8,7 +8,8 @@
 ## 20000: Postings
 
 >20001: User가 권한이 없음  
->20002: title 이 없음
+>20002: 해당 id의 Title 이 없음  
+>20003: 해당 id의 Posting이 없음
 
 ## 30000: Subscriptions
 >30001: 존재하지 않는 유저(10003?)
