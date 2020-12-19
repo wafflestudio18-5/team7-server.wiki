@@ -46,7 +46,7 @@
       ```
       {   
         "errorcode": "10001",   
-        "message": "invalid token"   
+        "message": "Invalid facebook token"   
       }
       ```
     - 닉네임이 중복된 경우   
