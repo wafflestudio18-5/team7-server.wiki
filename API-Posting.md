@@ -111,7 +111,7 @@ filter 기능을 위해 필요.
   ```
   {
     "errorcode": "20002",
-    "message": "The title does not exist"
+    "message": "Title does not exist"
   }
   ```
   or
@@ -120,8 +120,8 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "errorcode": "20001",
-    "message": "the user is not authorized"
+    "errorcode": "10004",
+    "message": "User is not authorized"
   }
   ```
 
@@ -199,8 +199,9 @@ filter 기능을 위해 필요.
   `Content`: 
     ```
     {
-      "content": Posting content,
-      "alignment": [왼쪽/ 중앙 정렬]
+      "title": Title name String,
+      "content": Posting content String,
+      "alignment": ["LEFT"/"CENTER"]
     }
     ```
 
@@ -218,7 +219,7 @@ filter 기능을 위해 필요.
         "nickname": User nickname,
       }, 
       "content": Posting content,
-      "alignemnt": Posting alignment,
+      "alignment": Posting alignment,
       "created_at": Posting created_at,
     },
   ```
@@ -269,7 +270,7 @@ filter 기능을 위해 필요.
       "nickname": User nickname,
     }, 
     "content": Posting content,
-    "alignemnt": Posting alignment,
+    "alignment": Posting alignment,
     "created_at": Posting created_at,
   }
   ```
@@ -279,7 +280,7 @@ filter 기능을 위해 필요.
   Content: 
   ```
   {
-    "errorcode": 20001,
+    "errorcode": 10004,
     "message": "User has no access"
   }
   ```
@@ -289,7 +290,7 @@ filter 기능을 위해 필요.
   ```
   {
     "errorcode": 20003,
-    "message": "Posting ID does not exist"
+    "message": "Posting does not exist"
   }
   ```
 
@@ -317,7 +318,7 @@ filter 기능을 위해 필요.
     ```
     {
       "content": Posting content,
-      "alignment": [왼쪽/ 중앙 정렬]
+      "alignment": ["LEFT"/"CENTER"]
     }
     ```
 
@@ -335,7 +336,7 @@ filter 기능을 위해 필요.
       "nickname": User nickname,
     }, 
     "content": Posting content,
-    "alignemnt": Posting alignment,
+    "alignment": Posting alignment,
     "created_at": Posting created_at,
   }
   ```
@@ -347,8 +348,9 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "errorcode": 20001
-    "message": "The user has no access to update the posting"
+    "errorcode": 10004
+    "message": "User is not authorized"
+
   }
   ```
 
@@ -420,8 +422,8 @@ filter 기능을 위해 필요.
   Content: 
   ```
   {
-    "errorcode": 20001,
-    "message": "The user is not admin"
+    "errorcode": 10004,
+    "message": "User is not authorized"
   }
   ```
 
@@ -460,8 +462,8 @@ filter 기능을 위해 필요.
   Content: 
   ```
   {
-    "errorcode": 20001,
-    "message": "The user is not admin"
+    "errorcode": 10004,
+    "message": "User is not authorized"
   }
   ```
 
