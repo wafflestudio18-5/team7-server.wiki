@@ -241,6 +241,15 @@
         "message": "Nickname duplicate"   
       }
       ```
+    - User가 권한이 없음   
+      **Code:** 401   
+      **Contents**: 
+      ```
+      {
+        "errorcode": "10004",
+        "message": "the user is not authorized"
+      }
+      ```
 - **Sample Call**:
 - **Notes**: 
 
@@ -297,6 +306,15 @@
         "errorcode": "10003"
         "message": "id invalid"   
       }   
+      ```
+    - User가 권한이 없음   
+      **Code:** 401   
+      **Contents**: 
+      ```
+      {
+        "errorcode": "10004",
+        "message": "the user is not authorized"
+      }
       ```
 - **Sample Call**:
 - **Notes**: 
