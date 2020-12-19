@@ -21,6 +21,14 @@
     * Code: 200    
       Content:         
 * Error Response:
+    * Code: 400
+      Content:
+      ```
+         {
+             "errorcode": "",
+             "message": "user does not exist"
+         }
+      ```
 * Sample Call:
 * Notes:   
 
