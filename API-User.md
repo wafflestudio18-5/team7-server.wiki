@@ -156,7 +156,7 @@
       ```
       {
         "errorcode": "10004",
-        "message": "the user is not authorized"
+        "message": "User is not authorized"
       }
       ```
 - **Sample Call**:
@@ -201,7 +201,7 @@
       ```
       {   
         "errorcode": "10003"
-        "message": "id invalid"   
+        "message": "User does not exist"   
       }   
       ```
 - **Sample Call**:
@@ -256,7 +256,7 @@
       ```
       {
         "errorcode": "10004",
-        "message": "the user is not authorized"
+        "message": "User is not authorized"
       }
       ```
 - **Sample Call**:
@@ -313,7 +313,7 @@
       ```
       {   
         "errorcode": "10003"
-        "message": "id invalid"   
+        "message": "User does not exist"  
       }   
       ```
 - **Sample Call**:
