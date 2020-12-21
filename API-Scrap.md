@@ -55,6 +55,15 @@
     * Code: 200    
       Content:         
 * Error Response:
+    * 존재하지 않는 게시글(unscrap전에 게시글이 삭제된 경우)   
+      Code: 400      
+      Content:   
+      ```
+             {
+                 "errorcode": "20003",
+                 "message": "Posting does not exist"
+             }
+      ```
     * 담지 않은(스크랩하지 않은) 글에 대한 담기취소 요청   
       Code: 400      
       Content:   
