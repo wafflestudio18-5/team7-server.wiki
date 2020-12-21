@@ -1,6 +1,6 @@
 ## Scrap
 > [POST postings/{posting_id}/scrap](https://github.com/wafflestudio18-5/team7-server/wiki/API-Scrap#%EB%8B%B4%EC%95%84%EA%B0%80%EA%B8%B0)  담아가기   
-> [DELETE postings/{posting_id}/scrap](https://github.com/wafflestudio18-5/team7-server/wiki/API-Scrap#%EB%8B%B4%EC%95%84%EC%98%A8-%EA%B8%80-%EC%82%AD%EC%A0%9C) 담아온 글 삭제   
+> [POST postings/{posting_id}/unscrap](https://github.com/wafflestudio18-5/team7-server/wiki/API-Scrap#%EB%8B%B4%EC%95%84%EC%98%A8-%EA%B8%80-%EC%82%AD%EC%A0%9C) 담아온 글 삭제   
 > [GET postings/scrapped](https://github.com/wafflestudio18-5/team7-server/wiki/API-Scrap#%EB%8B%B4%EC%95%84%EC%98%A8-%EA%B8%80-%EB%AA%A9%EB%A1%9D) 담아온 글 목록   
 
 ***
@@ -44,9 +44,9 @@
 ### 담아온 글 삭제   
    
 * URL   
-`postings/{posting_id}/scrap`   
+`postings/{posting_id}/unscrap`   
 * Method:   
-`DELETE`   
+`POST`   
 * URL Params   
 `None`   
 * Data Params   
