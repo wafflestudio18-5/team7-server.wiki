@@ -57,6 +57,15 @@
     * Code: 200    
       Content:         
 * Error Response:   
+    * 존재하지 않는 유저     
+      Code: 400   
+      Content:
+      ```
+         {
+             "errorcode": "10003",
+             "message": "User does not exist"
+         }
+      ```
     * 구독하고 있지 않은 User에 대한 구독취소 요청     
       Code: 400   
       Content:
