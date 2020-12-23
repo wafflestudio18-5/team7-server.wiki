@@ -23,7 +23,7 @@
   
   **Required**:
 
-  `facebookid=[string]` `accessToken=[string]` `nickname=[string]`
+  `facebookid=[string]` `accessToken=[string]`
 
 - **Success Response**
     - **Code:** 201   
@@ -47,15 +47,6 @@
       {   
         "errorcode": "10001",   
         "message": "Invalid facebook token"   
-      }
-      ```
-    - 닉네임이 중복된 경우   
-      **Code:** 400   
-      **Content**
-      ```
-      {   
-        "errorcode": "10002",   
-        "message": "Nickname duplicate"   
       }
       ```
 - **Sample Call**:
