@@ -17,7 +17,7 @@
 글감 리스트 보여주기
 - **URL**  
 
-  /title
+  /titles
 
 - **Method**  
 
@@ -66,7 +66,7 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /titles/{title_id}/postings
+  /postings
 
 - **Method**
 
