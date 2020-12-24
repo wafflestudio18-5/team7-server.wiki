@@ -159,7 +159,7 @@ filter 기능을 위해 필요.
           "id": Posting id,
           "writer": { 
             "id": User id,
-            "nickname": User nickname,
+            "nickname": User nickname String,
           }
           "content": Posting content,
           "alignemnt": Posting alignment,
@@ -192,7 +192,7 @@ filter 기능을 위해 필요.
 - URL Params
 
   Required: 
-  `query` : 글감 이름. 
+  `None` 
 
 - Data Params
 
@@ -321,7 +321,8 @@ filter 기능을 위해 필요.
   `PUT`
 
 - URL Params
-
+  
+  `None`
 
 - Data Params
 
@@ -391,7 +392,7 @@ filter 기능을 위해 필요.
 
 - URL Params
 
-  `query` : 글감 이름. 없어도 글쓰기 가능. 
+  `None`
 
 - Data Params
 
