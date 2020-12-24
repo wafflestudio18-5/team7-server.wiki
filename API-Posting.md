@@ -110,7 +110,7 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "errorcode": "20002",
+    "errorcode": 20002,
     "message": "Title does not exist"
   }
   ```
@@ -240,7 +240,7 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "errorcode": 20003,
+    "errorcode": 20004,
     "message": "Content is empty"
   }
   ```
@@ -371,7 +371,7 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "errorcode": 20003,
+    "errorcode": 20004,
     "message": "Content is empty"
   }
   ```
@@ -454,7 +454,7 @@ filter 기능을 위해 필요.
   Contents: 
   ```
   {
-    "errorcode": 20003,
+    "errorcode": 20005,
     "message": "Title name is empty"
   }
   ```
