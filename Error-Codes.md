@@ -4,6 +4,7 @@
 >10002: nickname이 중복됨   
 >10003: 해당 id의 user가 존재하지 않음   
 >10004: User가 권한이 없음   
+>10005: 이미 가입된 User가 sign up 요청하는 경우   
 
 ## 20000: Postings
 
