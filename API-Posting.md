@@ -48,8 +48,8 @@ filter 기능을 위해 필요.
     {
       "titles": [
         {
-          "id": Title id,
-          "name": Title name,
+          "id": String // Title id,
+          "name": String // Title name,
         },
         ...
       ], (없으면 [])
@@ -89,13 +89,13 @@ filter 기능을 위해 필요.
         {
           "writer": { 
             "id": User id,
-            "nickname": User nickname,
+            "nickname": String // User nickname,
           }
 
           "id":  Posting id,
-          "content": Posting content,
-          "alignemnt": Posting alignment,
-          "created_at": Posting created_at,
+          "content": String // Posting content,
+          "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+          "created_at": String // Posting created_at,
         },
         ...
       ], (글이 없으면 [])
@@ -159,11 +159,11 @@ filter 기능을 위해 필요.
           "id": Posting id,
           "writer": { 
             "id": User id,
-            "nickname": User nickname String,
+            "nickname": String // User nickname,
           }
-          "content": Posting content,
-          "alignemnt": Posting alignment,
-          "created_at": Posting created_at,
+          "content": String // Posting content,
+          "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+          "created_at": String // Posting created_at,
         },
         ...
       ], (글이 없으면 [])
@@ -199,9 +199,9 @@ filter 기능을 위해 필요.
   `Content`: 
     ```
     {
-      "title": Title name String,
-      "content": Posting content String,
-      "alignment": ["LEFT"/"CENTER"]
+      "title": String // Title name,
+      "content": String // Posting content,
+      "alignment": ["LEFT"/"CENTER"] // Posting alignment,
     }
     ```
 
@@ -219,7 +219,7 @@ filter 기능을 위해 필요.
         "nickname": User nickname,
       }, 
       "content": Posting content,
-      "alignment": Posting alignment,
+      "alignment": ["LEFT"/"CENTER"] // Posting alignment,
       "created_at": Posting created_at,
     },
   ```
@@ -281,7 +281,7 @@ filter 기능을 위해 필요.
       "nickname": User nickname,
     }, 
     "content": Posting content,
-    "alignment": Posting alignment,
+    "alignment": ["LEFT"/"CENTER"] // Posting alignment,
     "created_at": Posting created_at,
   }
   ```
@@ -330,7 +330,7 @@ filter 기능을 위해 필요.
     ```
     {
       "content": Posting content,
-      "alignment": ["LEFT"/"CENTER"]
+      "alignment": ["LEFT"/"CENTER"] // Posting alignment,
     }
     ```
 
@@ -348,7 +348,7 @@ filter 기능을 위해 필요.
       "nickname": User nickname,
     }, 
     "content": Posting content,
-    "alignment": Posting alignment,
+    "alignment": "alignment": ["LEFT"/"CENTER"] // Posting alignment,
     "created_at": Posting created_at,
   }
   ```
