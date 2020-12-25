@@ -49,6 +49,15 @@
         "message": "Invalid facebook token"   
       }
       ```
+    - 닉네임이 중복된 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {   
+        "errorcode" : "10002",   
+        "message": "Nickname duplicate"   
+      }
+      ```
 - **Sample Call**:
 - **Notes**: 
 
@@ -94,15 +103,6 @@
       {   
         "errorcode": "10001",   
         "message": "Invalid token"   
-      }
-      ```
-    - 닉네임이 중복된 경우   
-      **Code:** 400   
-      **Content**
-      ```
-      {   
-        "errorcode" : "10002",   
-        "message": "Nickname duplicate"   
       }
       ```
 - **Sample Call**: 
