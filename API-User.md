@@ -64,7 +64,7 @@
       ```
       {   
         "errorcode" : "10005",   
-        "message": "User already exists"   
+        "message": "User already signed up"   
       }
       ```
 - **Sample Call**:
