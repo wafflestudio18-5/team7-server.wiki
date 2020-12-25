@@ -23,7 +23,7 @@
   
   **Required**:
 
-  `facebookid=[string]` `access_token=[string]` `nickname=[stirng]`
+  `facebookid=[string]` `access_token=[string]` `nickname=[string]`
 
 - **Success Response**
     - **Code:** 201   
