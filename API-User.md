@@ -58,6 +58,15 @@
         "message": "Nickname duplicate"   
       }
       ```
+    - 이미 가입된 User인 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {   
+        "errorcode" : "10005",   
+        "message": "User already exists"   
+      }
+      ```
 - **Sample Call**:
 - **Notes**: 
 
