@@ -45,7 +45,7 @@
       **Content**
       ```
       {   
-        "errorcode": "10001",   
+        "errorcode": 10001,   
         "message": "Invalid facebook token"   
       }
       ```
@@ -54,7 +54,7 @@
       **Content**
       ```
       {   
-        "errorcode" : "10002",   
+        "errorcode" : 10002,   
         "message": "Nickname duplicate"   
       }
       ```
@@ -63,7 +63,7 @@
       **Content**
       ```
       {   
-        "errorcode" : "10005",   
+        "errorcode" : 10005,   
         "message": "User already signed up"   
       }
       ```
@@ -110,7 +110,7 @@
       **Content**
       ```
       {   
-        "errorcode": "10001",   
+        "errorcode": 10001,   
         "message": "Invalid token"   
       }
       ```
@@ -155,7 +155,7 @@
       **Contents**: 
       ```
       {
-        "errorcode": "10004",
+        "errorcode": 10004,
         "message": "User is not authorized"
       }
       ```
@@ -200,7 +200,7 @@
       **Content**
       ```
       {   
-        "errorcode": "10003"
+        "errorcode": 10003,
         "message": "User does not exist"   
       }   
       ```
@@ -246,7 +246,7 @@
       **Content**
       ```
       {   
-        "errorcode": "10002",   
+        "errorcode": 10002,   
         "message": "Nickname duplicate"   
       }
       ```
@@ -255,7 +255,7 @@
       **Contents**: 
       ```
       {
-        "errorcode": "10004",
+        "errorcode": 10004,
         "message": "User is not authorized"
       }
       ```
@@ -311,7 +311,7 @@
       **Content**
       ```
       {   
-        "errorcode": "10003"
+        "errorcode": 10003,
         "message": "User does not exist"  
       }   
       ```
