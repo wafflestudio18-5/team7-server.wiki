@@ -116,6 +116,15 @@ filter 기능을 위해 필요.
   ```
   or
 
+  Code: 400   
+  Contents: 
+  ```
+  {
+    "errorcode": 20006,
+    "message": "Title query params are improper"
+  }
+  ```
+  or
   Code: 401   
   Contents: 
   ```
