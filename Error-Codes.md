@@ -12,6 +12,7 @@
 >20003: 해당 id의 Posting이 없음  
 >20004: Posting의 content가 비어 있음  
 >20005: Title name이 비어 있음
+>20006: Title query의 param이 올바르지 않음
 
 ## 30000: Subscriptions
 >30001: 이미 구독한 User에 대한 구독 요청  
