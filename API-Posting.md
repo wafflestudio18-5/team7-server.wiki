@@ -114,16 +114,7 @@ filter 기능을 위해 필요.
     "message": "Title does not exist"
   }
   ```
-  or
 
-  Code: 400   
-  Contents: 
-  ```
-  {
-    "errorcode": 20006,
-    "message": "Title query params are improper"
-  }
-  ```
   or
   Code: 401   
   Contents: 
@@ -466,6 +457,17 @@ filter 기능을 위해 필요.
   {
     "errorcode": 20005,
     "message": "Title name is empty"
+  }
+  ```
+
+  or
+
+  Code: 400   
+  Contents: 
+  ```
+  {
+    "errorcode": 20006,
+    "message": "Title name is duplicate"
   }
   ```
 - Sample Call:
