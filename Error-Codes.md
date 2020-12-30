@@ -8,7 +8,7 @@
 
 ## 20000: Postings
 
->20002: 해당 id의 Title 이 없음.  
+>20002: 해당 id의 Title 이 없거나 GET /titles/ 쿼리의 params가 잘못됨.  
 >20003: 해당 id의 Posting이 없음.  
 >20004: Posting의 content가 비어 있음.  
 >20005: Title name이 비어 있음.  
