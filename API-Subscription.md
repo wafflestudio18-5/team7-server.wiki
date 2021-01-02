@@ -100,7 +100,7 @@
                   "id": Posting id,
                   "title": Title titlename,
                   "content": Posting content,
-                  "writer": User username,
+                  "writer": User nickname,
                   "created_at": Posting created_at,
               },
               ...
