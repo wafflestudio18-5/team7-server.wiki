@@ -202,6 +202,7 @@ filter 기능을 위해 필요.
       "title": String // Title name,
       "content": String // Posting content,
       "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+      "is_public": Boolean // Posting is_public
     }
     ```
 
@@ -213,13 +214,14 @@ filter 기능을 위해 필요.
   ``` 
     {
       "id": Posting id,
-      "title": Title name,
+      "title": String // Title name,
       "writer": { 
         "id": User id,
         "nickname": User nickname,
       }, 
-      "content": Posting content,
+      "content": String // Posting content,
       "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+      "is_public": Boolean // Posting is_public,
       "created_at": Posting created_at,
     },
   ```
@@ -282,6 +284,7 @@ filter 기능을 위해 필요.
     }, 
     "content": Posting content,
     "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+    "is_public": Boolean // Posting is_public
     "created_at": Posting created_at,
   }
   ```
@@ -329,8 +332,9 @@ filter 기능을 위해 필요.
   `Content`: 
     ```
     {
-      "content": Posting content,
+      "content": String // Posting content,
       "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+      "is_public": Boolean // Posting is_public
     }
     ```
 
@@ -347,8 +351,9 @@ filter 기능을 위해 필요.
       "id": User id,
       "nickname": User nickname,
     }, 
-    "content": Posting content,
-    "alignment": "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+    "content": String // Posting content,
+    "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+    "is_public": Boolean // Posting is_public
     "created_at": Posting created_at,
   }
   ```
