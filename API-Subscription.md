@@ -133,8 +133,8 @@
           "writers": [ (내가 구독하는 작가들)
               {
                   "id": User id,
-                  "username": User nickname,
-                  "description": User description,
+                  "username": UserProfile nickname,
+                  "description": UserProfile description,
               },
               ...
           ],(구독하는 작가(User)가 없는 경우 [])
@@ -166,8 +166,8 @@
           "subscribers": [ (나를 구독하는 구독자들)
               {
                   "id": User id,
-                  "username": User nickname,
-                  "description": User description,
+                  "username": UserProfile nickname,
+                  "description": UserProfile description,
               },
               ...
           ],(나를 구독하는 User가 없는 경우 [])
