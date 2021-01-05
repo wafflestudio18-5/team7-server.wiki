@@ -114,6 +114,15 @@
         "message": "Invalid token"   
       }
       ```
+    - 회원가입 하지 않은 User가 login 요청하는 경우   
+      **Code:** 400   
+      **Content**
+      ```
+      {   
+        "errorcode": 10006,   
+        "message": "No user"   
+      }
+      ```
 - **Sample Call**: 
 - **Notes**: 
 
