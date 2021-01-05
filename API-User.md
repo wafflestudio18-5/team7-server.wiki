@@ -120,7 +120,7 @@
       ```
       {   
         "errorcode": 10006,   
-        "message": "No user"   
+        "message": "Not signed up"   
       }
       ```
 - **Sample Call**: 
