@@ -88,7 +88,7 @@
   
   **Required**:
 
-  `facebookid=[string]` `accessToken=[string]`
+  `facebookid=[string]` `access_token=[string]`
 
 - **Success Response**
     - **Code:** 200   
