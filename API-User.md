@@ -306,6 +306,7 @@
             "id": Posting id,
             "title": Title name,
             "content": Posting content,
+            "is_public": Boolean // Posting is_public
             "created_at": Posting created_at,
           },
           ...postings
