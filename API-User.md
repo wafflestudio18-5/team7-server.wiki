@@ -203,7 +203,8 @@
         "nickname": Nickname,
         "description": User description,
         "first_posted_at": First Posting Time,
-        "count_public_postings": Integer
+        "count_public_postings": Integer,
+        "Subscribing": Boolean // 구독중이면 True
       }
       ```
 - **Error Response**
