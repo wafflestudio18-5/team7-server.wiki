@@ -151,7 +151,7 @@
 ###  나를 구독하는 구독자 목록
 구독목록 - 나를 구독  
 * URL   
-`/users/subscribers`      
+`/users/subscriber`      
 * Method:   
 `GET`   
 * URL Params   
