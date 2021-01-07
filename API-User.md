@@ -156,6 +156,8 @@
         "nickname": Nickname,
         "description": User description,
         "first_posted_at": First Posting Time,
+        "count_public_postings": Integer,
+        "count_all_postings": Integer,
       }
       ```
 - **Error Response**
@@ -201,6 +203,7 @@
         "nickname": Nickname,
         "description": User description,
         "first_posted_at": First Posting Time,
+        "count_public_postings": Integer
       }
       ```
 - **Error Response**
