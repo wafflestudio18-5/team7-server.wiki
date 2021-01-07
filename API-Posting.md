@@ -87,7 +87,8 @@ filter 기능을 위해 필요.
 
     Content:
     ```
-    {
+    {  
+      "id": Title id,
       "name": String,
       "is_official": Boolean,
       "postings": []
