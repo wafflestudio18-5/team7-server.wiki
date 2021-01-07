@@ -96,6 +96,7 @@ filter 기능을 위해 필요.
           "content": String // Posting content,
           "alignment": ["LEFT"/"CENTER"] // Posting alignment,
           "created_at": String // Posting created_at,
+          "is_public": Boolean,
         },
         ...
       ], (글이 없으면 [])
@@ -164,6 +165,7 @@ filter 기능을 위해 필요.
           "content": String // Posting content,
           "alignment": ["LEFT"/"CENTER"] // Posting alignment,
           "created_at": String // Posting created_at,
+          "is_public": Boolean,
         },
         ...
       ], (글이 없으면 [])
