@@ -2,7 +2,7 @@
 > [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-titles) : 글감 List   
 
 > [GET /titles/{title_id}/postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings) : 해당 글감으로된 글 목록  
-> [GET /postings/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings-today) : 오늘의 글감과 글들 보기  
+> [GET /titles/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings-today) : 오늘의 글감과 글들 보기  
 > [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#write-a-posting) : 글 쓰기   
 > [GET /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-a-posting) : 글 보기  
 > [PUT /postings/{posting_id}](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#update-a-posting) : 글 수정  
@@ -50,6 +50,8 @@ filter 기능을 위해 필요.
         {
           "id": String // Title id,
           "name": String // Title name,
+          "count_public_postings": Integer,
+          "count_all_postings": Integer,
         },
         ...
       ], (없으면 [])
@@ -135,7 +137,7 @@ filter 기능을 위해 필요.
 
 - **URL**
 
-  /postings/today
+  /titles/today
 
 - **Method**
 
