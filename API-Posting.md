@@ -1,6 +1,6 @@
 ## Posting
 > [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-titles) : 글감 List   
-> [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#create-titles) : 글감 만들기  
+> [POST /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#create-titles) : 글감 만들기  
 > [GET /titles/{title_id}/postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings) : 해당 글감으로된 글 목록  
 > [GET /titles/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings-today) : 오늘의 글감과 글들 보기  
 > [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#write-a-posting) : 글 쓰기   
