@@ -90,7 +90,6 @@ filter 기능을 위해 필요.
     {  
       "id": Title id,
       "name": String,
-      "is_official": Boolean,
       "postings": []
     }
     ``` 
