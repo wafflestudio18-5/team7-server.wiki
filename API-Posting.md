@@ -1,6 +1,6 @@
 ## Posting
 > [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-titles) : 글감 List   
-
+> [GET /titles](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#create-titles) : 글감 만들기  
 > [GET /titles/{title_id}/postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings) : 해당 글감으로된 글 목록  
 > [GET /titles/today](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#read-postings-today) : 오늘의 글감과 글들 보기  
 > [POST /postings](https://github.com/wafflestudio18-5/team7-server/wiki/API-Posting#write-a-posting) : 글 쓰기   
@@ -17,7 +17,7 @@
 글감 리스트 보여주기
 - **URL**  
 
-  /titles
+  /titles/
 
 - **Method**  
 
@@ -62,6 +62,41 @@ filter 기능을 위해 필요.
 - **Error Response**
 - **Sample Call**:
 - **Notes**: 
+
+## Create titles
+글감 만들기
+- **URL**  
+
+  /titles/
+
+- **Method**  
+
+  `POST`
+
+- URL Params
+  `None`
+
+- `Data Params**
+  
+  {
+    "name": String
+  }
+
+- **Success Response**:
+  - Code: 200
+
+    Content:
+    ```
+    {
+      "name": String,
+      "is_official": Boolean,
+      "postings": []
+    }
+    ``` 
+- **Error Response**
+- **Sample Call**:
+- **Notes**: 
+  Title을 처음 만들 때는 해당 글감의 postings가 없음
 
 ## Read postings
 해당 글감과 글 리스트
