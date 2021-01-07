@@ -299,14 +299,15 @@
       {
         "postings": [
           {
-            writer: {
+            "id": Posting id,
+            "title": String // Title name,
+            "writer": { 
               "id": User id,
               "nickname": User nickname,
-            }
-            "id": Posting id,
-            "title": Title name,
-            "content": Posting content,
-            "is_public": Boolean // Posting is_public
+            }, 
+            "content": String // Posting content,
+            "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+            "is_public": Boolean // Posting is_public,
             "created_at": Posting created_at,
           },
           ...postings
