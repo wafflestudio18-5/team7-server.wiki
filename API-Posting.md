@@ -122,6 +122,7 @@ filter 기능을 위해 필요.
   - Content:
     ```
     {
+      "title": Title name,
       "postings": [
         {
           "writer": { 
