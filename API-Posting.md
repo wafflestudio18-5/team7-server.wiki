@@ -180,7 +180,9 @@ filter 기능을 위해 필요.
 
 - **URL Params**
 
-  `None`
+  `query` - 이름으로 글감 검색할 때 사용.
+
+  `cursor`, `pageSize`
 
 - **Data Params**
 
