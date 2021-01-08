@@ -95,13 +95,18 @@
       Content:   
       ```
       {
-          "postings": [ (내가 구독하는 작가들의 글)
+          "stored_postings": [ (내가 구독하는 작가들의 글)
               {
-                  "id": Posting id,
-                  "title": Title titlename,
-                  "content": Posting content,
-                  "writer": User nickname,
-                  "created_at": Posting created_at,
+                "id": Posting id,
+                "writer": { 
+                  "id": User id,
+                  "nickname": String // User nickname,
+                }
+                "title": String // Title name,
+                "content": String // Posting content,
+                "alignment": ["LEFT"/"CENTER"] // Posting alignment,
+                "created_at": String // Posting created_at,
+                "is_public": Boolean,
               },
               ...
           ],(구독하는 작가의 글들이 없는 경우 [])
